@@ -52,6 +52,8 @@ Latent Space: The AI Engineer Podcast
 Listen on
 Apple Podcasts Spotify YouTube Pocket Casts Overcast Castro
 Recent episodes
+How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero
+Dec 1, 2026
 Inside the AI Training Data Market — Gabe Greenberg, G2i
 Nov 27, 2026
 How Clay Builds GTM Agents — Jeff Barg, Head of AI
@@ -70,5 +72,3 @@ Nov 9, 2026
 Nov 8, 2026
 Controlling Biology - Fabian Theis, Helmholtz Munich
 Nov 6, 2026
-Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora
-Nov 2, 2026
