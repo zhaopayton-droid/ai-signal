@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-01T07:25:08.942471+00:00",
+  "generated_at": "2026-12-02T07:47:48.849533+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "https://lexfridman.com/?p=7841",
+      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "channel": "Lex Fridman",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "pub_date": "2026-12-01T22:43:29+00:00",
+      "transcript_path": "feeds/transcripts/8d4d2380e46d05a8b90cecfb.txt",
+      "transcript_chars": 248614,
+      "transcript_source": "description_transcript_link",
+      "cached_at": "2026-12-02T07:47:48.849533+00:00",
+      "last_seen_at": "2026-12-02T07:47:48.849533+00:00",
+      "expires_at": "2026-12-16T07:47:48.849533+00:00"
+    },
     {
       "guid": "01a22d9e-c7cb-7bc6-88d0-c2532495e98e",
       "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
