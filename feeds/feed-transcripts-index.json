@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-03T12:27:34.464372+00:00",
+  "generated_at": "2026-12-03T21:23:36.673151+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
+      "link": "https://deepmind.com/podcast",
+      "channel": "Google DeepMind Podcast",
+      "title": "Reading between the data: AI & economic growth",
+      "pub_date": "2026-12-03T18:24:11+00:00",
+      "transcript_path": "feeds/transcripts/1a2512f4e0aa1ff17fb6113a.txt",
+      "transcript_chars": 18629,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-03T21:23:36.673151+00:00",
+      "last_seen_at": "2026-12-03T21:23:36.673151+00:00",
+      "expires_at": "2026-12-17T21:23:36.673151+00:00"
+    },
     {
       "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -12,8 +25,8 @@
       "transcript_chars": 26333,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T12:27:34.464372+00:00",
-      "last_seen_at": "2026-12-03T12:27:34.464372+00:00",
-      "expires_at": "2026-12-17T12:27:34.464372+00:00"
+      "last_seen_at": "2026-12-03T21:23:36.673151+00:00",
+      "expires_at": "2026-12-17T21:23:36.673151+00:00"
     },
     {
       "guid": "01a23329-d529-7732-a524-03b750980c12",
@@ -38,8 +51,8 @@
       "transcript_chars": 248614,
       "transcript_source": "description_transcript_link",
       "cached_at": "2026-12-02T07:47:48.849533+00:00",
-      "last_seen_at": "2026-12-03T12:27:34.464372+00:00",
-      "expires_at": "2026-12-17T12:27:34.464372+00:00"
+      "last_seen_at": "2026-12-03T21:23:36.673151+00:00",
+      "expires_at": "2026-12-17T21:23:36.673151+00:00"
     },
     {
       "guid": "01a22d9e-c7cb-7bc6-88d0-c2532495e98e",
