@@ -1,13 +1,76 @@
 {
   "articles": [
     {
+      "id": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "source": "stratechery",
+      "source_name": "Stratechery (Ben Thompson)",
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "published": "2026-12-03T11:00:00+00:00",
+      "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI."
+    },
+    {
+      "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
       "id": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
       "source": "stratechery",
       "source_name": "Stratechery (Ben Thompson)",
-      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "title": "AWS re:Invent, Structural Security, Ergo",
       "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
       "published": "2026-12-02T11:00:00+00:00",
       "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model."
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+    },
+    {
+      "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "2026-12-02T01:05:00+00:00",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
+      "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+    },
+    {
+      "id": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude."
     },
     {
       "id": "https://www.anthropic.com/research/finding-logic-bugs",
@@ -19,13 +82,13 @@
       "summary": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best."
     },
     {
-      "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "id": "https://openai.com/business/customer-stories/godaddy",
       "source": "openai",
       "source_name": "OpenAI",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
       "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
     },
     {
       "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -44,26 +107,8 @@
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "published": "2026-12-01T16:58:29+00:00",
       "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-    },
-    {
-      "id": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
-    },
-    {
-      "id": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
-      "source": "stratechery",
-      "source_name": "Stratechery (Ben Thompson)",
-      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
-      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
-      "published": "2026-12-01T11:00:00+00:00",
-      "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-02T17:16:58.489804+00:00"
+  "generated_at": "2026-12-03T12:26:03.952308+00:00"
 }

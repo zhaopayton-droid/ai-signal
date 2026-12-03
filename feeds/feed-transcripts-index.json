@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-02T17:17:38.387776+00:00",
+  "generated_at": "2026-12-03T12:27:34.464372+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "channel": "Dwarkesh Patel",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "pub_date": "2026-12-02T19:23:03+00:00",
+      "transcript_path": "feeds/transcripts/dc13d64124670547901d2b3c.txt",
+      "transcript_chars": 26333,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-03T12:27:34.464372+00:00",
+      "last_seen_at": "2026-12-03T12:27:34.464372+00:00",
+      "expires_at": "2026-12-17T12:27:34.464372+00:00"
+    },
     {
       "guid": "01a23329-d529-7732-a524-03b750980c12",
       "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
@@ -25,8 +38,8 @@
       "transcript_chars": 248614,
       "transcript_source": "description_transcript_link",
       "cached_at": "2026-12-02T07:47:48.849533+00:00",
-      "last_seen_at": "2026-12-02T17:17:38.387776+00:00",
-      "expires_at": "2026-12-16T17:17:38.387776+00:00"
+      "last_seen_at": "2026-12-03T12:27:34.464372+00:00",
+      "expires_at": "2026-12-17T12:27:34.464372+00:00"
     },
     {
       "guid": "01a22d9e-c7cb-7bc6-88d0-c2532495e98e",
