@@ -1,6 +1,25 @@
 {
   "podcasts": [
     {
+      "channel": "Y Combinator Startup Podcast",
+      "speaker_type": "channel",
+      "domain": "ai",
+      "guid": "aa782042-e668-458a-8e94-c685df46a468",
+      "title": "How To Build The Future: Supabase",
+      "pub_date": "2026-12-04T14:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/ycombinator/episodes/How-To-Build-The-Future-Supabase-e3tghi1",
+      "audio_url": "https://anchor.fm/s/8c1524bc/podcast/play/130614273/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438318970-44100-2-8666678b1c151.mp3",
+      "audio_bytes": 51849089,
+      "duration": "00:54:00",
+      "description": "<p>The next wave of software may be built by people who have never thought of themselves as developers.</p><p>Supabase (S20) is a backend-as-a-service built around Postgres, and it’s completely changed the way companies manage their data.</p><p>Today, they oversee more than 50 million databases and deploy over a million new ones every week, 70% of which are created by AI agents.</p><p>For How to Build the Future, co-founders Paul Copplestone and Ant Wilson sit down with Jared and Harj to tell the story of how Supabase got here, from an unfinished product that unexpectedly took off on Hacker News to becoming one of the default backends for a new generation of AI-built software.</p><p>They also explore what happens as the ability to build software spreads far beyond traditional developers, and what the world could look like when almost anyone can become a builder.</p>\n",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "episode_page: Spotify/Anchor catalog pages are show notes, not transcripts; youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
       "channel": "Sharp Tech with Ben Thompson",
       "speaker_type": "channel",
       "domain": "ai",
@@ -609,6 +628,50 @@
       "transcript_video_id": "ra2AqnezNcY",
       "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ra2AqnezNcY! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
+    },
+    {
+      "channel": "TIME",
+      "domain": "ai",
+      "person": "Jensen Huang",
+      "search_query": "Jensen Huang interview",
+      "guid": "yt:R_PYLVrZnnw",
+      "title": "Jensen Huang Testimony LIVE: Senate Grills Nvidia CEO",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-04T18:53:41.009971+00:00",
+      "link": "https://www.youtube.com/watch?v=R_PYLVrZnnw",
+      "audio_url": "",
+      "duration": "3:06:27",
+      "description": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee in a public hearing to respond to questions about ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "R_PYLVrZnnw",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=R_PYLVrZnnw! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
+    },
+    {
+      "channel": "Sharp Tech Podcast",
+      "domain": "ai",
+      "person": "Ben Thompson",
+      "search_query": "Ben Thompson Stratechery interview",
+      "guid": "yt:GwiK-LkJGv4",
+      "title": "The Future of Shopping, Amazon’s Edge, and Cryptography Concerns | Sharp Tech with Ben Thompson",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-04T18:53:41.009971+00:00",
+      "link": "https://www.youtube.com/watch?v=GwiK-LkJGv4",
+      "audio_url": "",
+      "duration": "1:31:42",
+      "description": "Andrew Sharp and Ben Thompson spend the first hour on the future of e-commerce. They discuss two New York Times stories on ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "GwiK-LkJGv4",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GwiK-LkJGv4! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
     }
   ],
   "errors": [
@@ -620,5 +683,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-04T10:56:45.741645+00:00"
+  "generated_at": "2026-12-04T18:53:37.736446+00:00"
 }
