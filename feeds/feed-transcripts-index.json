@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:54:44.082178+00:00",
+  "generated_at": "2026-12-05T03:24:06.379233+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 18629,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:23:36.673151+00:00",
-      "last_seen_at": "2026-12-04T18:54:44.082178+00:00",
-      "expires_at": "2026-12-18T18:54:44.082178+00:00"
+      "last_seen_at": "2026-12-05T03:24:06.379233+00:00",
+      "expires_at": "2026-12-19T03:24:06.379233+00:00"
     },
     {
       "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -25,8 +25,8 @@
       "transcript_chars": 26333,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T12:27:34.464372+00:00",
-      "last_seen_at": "2026-12-04T18:54:44.082178+00:00",
-      "expires_at": "2026-12-18T18:54:44.082178+00:00"
+      "last_seen_at": "2026-12-05T03:24:06.379233+00:00",
+      "expires_at": "2026-12-19T03:24:06.379233+00:00"
     },
     {
       "guid": "01a23329-d529-7732-a524-03b750980c12",
