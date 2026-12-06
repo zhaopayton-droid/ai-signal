@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-05T18:44:35.422213+00:00",
+  "generated_at": "2026-12-06T03:00:34.470419+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "yt:R_PYLVrZnnw",
+      "link": "https://www.youtube.com/watch?v=R_PYLVrZnnw",
+      "channel": "TIME",
+      "title": "Jensen Huang Testimony LIVE: Senate Grills Nvidia CEO",
+      "pub_date": "2026-12-03T18:27:53+00:00",
+      "transcript_path": "feeds/transcripts/2374c46f1ff0013cfba86d4f.txt",
+      "transcript_chars": 165008,
+      "transcript_source": "youtube_transcript_api",
+      "cached_at": "2026-12-06T03:00:34.470419+00:00",
+      "last_seen_at": "2026-12-06T03:00:34.470419+00:00",
+      "expires_at": "2026-12-20T03:00:34.470419+00:00"
+    },
     {
       "guid": "01a2427a-14b8-79a0-a673-7dbadc6cdc64",
       "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
@@ -64,8 +77,8 @@
       "transcript_chars": 18629,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:23:36.673151+00:00",
-      "last_seen_at": "2026-12-05T18:44:35.422213+00:00",
-      "expires_at": "2026-12-19T18:44:35.422213+00:00"
+      "last_seen_at": "2026-12-06T03:00:34.470419+00:00",
+      "expires_at": "2026-12-20T03:00:34.470419+00:00"
     },
     {
       "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
