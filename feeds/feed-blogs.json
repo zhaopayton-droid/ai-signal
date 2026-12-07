@@ -17,17 +17,8 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "published": "2026-12-05T00:00:00+00:00",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-    },
-    {
-      "id": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-06T18:37:57.620149+00:00"
+  "generated_at": "2026-12-07T03:02:00.686265+00:00"
 }
