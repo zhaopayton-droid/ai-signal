@@ -96,25 +96,6 @@
       "transcript_chars": 0
     },
     {
-      "channel": "All-In Podcast",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "72ae24ca-c363-47c7-bd64-0c6e7239605a",
-      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
-      "pub_date": "2026-12-05T00:24:00+00:00",
-      "link": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
-      "audio_bytes": 124797547,
-      "duration": "01:26:40",
-      "description": "<p>(0:00) RIP Warren Buffett: Legacy and lessons</p> <p>(14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI</p> <p>(29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy</p> <p>(55:55) Encryption panic: Is AI about to break cryptography?</p> <p>Follow the besties:</p> <p><a href=\"https://x.com/chamath\">https://x.com/chamath</a></p> <p><a href=\"https://x.com/Jason\">https://x.com/Jason</a></p> <p><a href= \"https://x.com/DavidSacks\">https://x.com/DavidSacks</a></p> <p><a href= \"https://x.com/friedberg\">https://x.com/friedberg</a></p> <p>Follow on X:</p> <p><a href= \"https://x.com/theallinpod\">https://x.com/theallinpod</a></p> <p>Follow on Instagram:</p> <p><a href= \"https://www.instagram.com/theallinpod\">https://www.instagram.com/theallinpod</a></p> <p>Follow on TikTok:</p> <p><a href= \"https://www.tiktok.com/@allin\">https://www.tiktok.com/@allin</a></p> <p>Follow on LinkedIn:</p> <p><a href= \"https://www.linkedin.com/company/allinpod\">https://www.linkedin.com/company/allinpod</a></p> <p>Intro Music Credit:</p> <p><a href=\"https://rb.gy/tppkzl\">https://rb.gy/tppkzl</a></p> <p><a href= \"https://x.com/yung_spielburg\">https://x.com/yung_spielburg</a></p> <p>Intro Video Credit:</p> <p><a href= \"https://x.com/TheZachEffect\">https://x.com/TheZachEffect</a></p> <p>Referenced in the show:</p> <p><a href= \"https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d\"> https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d</a></p> <p><a href= \"https://x.com/chamath/status/2128184306694778994\">https://x.com/chamath/status/2128184306694778994</a></p> <p><a href= \"https://fox40.com/news/national-and-world-news/jensen-huang-endures-brutal-hearing-5-takeaways\"> https://fox40.com/news/national-and-world-news/jensen-huang-endures-brutal-hearing-5-takeaways</a></p> <p><a href= \"https://spectrumlocalnews.com/nys/capital-region/politics",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": null,
-      "transcript_error": "episode_page: text too sparse to be a transcript (3726 chars for 86 min); youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
       "channel": "Sharp Tech Podcast",
       "domain": "ai",
       "person": "Ben Thompson",
@@ -445,28 +426,6 @@
       "transcript_chars": 0
     },
     {
-      "channel": "Mind Blowing Science",
-      "domain": "ai",
-      "person": "Naval Ravikant",
-      "search_query": "Naval Ravikant AI interview",
-      "guid": "yt:jBSj6MZYvjc",
-      "title": "The Almanack of Naval Ravikant (Part 3): Why Happiness Is a Skill | Book Podcast",
-      "pub_date": "2026-12-01T06:11:52+00:00",
-      "pub_date_source": "youtube_page",
-      "publish_date_unverified": false,
-      "first_seen": "2026-12-01T07:24:22.384540+00:00",
-      "link": "https://www.youtube.com/watch?v=jBSj6MZYvjc",
-      "audio_url": "",
-      "duration": "25:32",
-      "description": "Can you actually train yourself to be happy, or is it just luck and circumstances? 🎙️   In the final part of our deep-dive interview ...",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": "jBSj6MZYvjc",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=jBSj6MZYvjc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_chars": 0
-    },
-    {
       "channel": "Library Of Wealth and Neural Nutshell",
       "domain": "ai",
       "person": "Dario Amodei",
@@ -642,6 +601,50 @@
       "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=QRvi3kRVKBE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "region": "tw",
       "transcript_chars": 0
+    },
+    {
+      "channel": "Page & Mic",
+      "domain": "ai",
+      "person": "Naval Ravikant",
+      "search_query": "Naval Ravikant AI interview",
+      "guid": "yt:jBSj6MZYvjc",
+      "title": "The Almanack of Naval Ravikant (Part 3): Why Happiness Is a Skill | Book Podcast",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-08T07:26:46.667187+00:00",
+      "link": "https://www.youtube.com/watch?v=jBSj6MZYvjc",
+      "audio_url": "",
+      "duration": "25:32",
+      "description": "Can you actually train yourself to be happy, or is it just luck and circumstances? 🎙️   In the final part of our deep-dive interview ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "jBSj6MZYvjc",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=jBSj6MZYvjc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
+    },
+    {
+      "channel": "Shelf Life",
+      "domain": "ai",
+      "person": "Naval Ravikant",
+      "search_query": "Naval Ravikant AI interview",
+      "guid": "yt:4he2IABGxAM",
+      "title": "The Almanack of Naval Ravikant In 20 Min",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-08T07:26:46.667187+00:00",
+      "link": "https://www.youtube.com/watch?v=4he2IABGxAM",
+      "audio_url": "",
+      "duration": "19:54",
+      "description": "Wealth isn't a salary. It's assets that earn while you sleep. Eric Jorgenson's 2020 collection of Naval Ravikant's ideas, weighed ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "4he2IABGxAM",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=4he2IABGxAM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
     }
   ],
   "errors": [
@@ -653,5 +656,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-07T23:42:59.246864+00:00"
+  "generated_at": "2026-12-08T07:26:44.138876+00:00"
 }
