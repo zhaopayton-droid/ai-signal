@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:30:58.834912+00:00",
+  "generated_at": "2026-12-10T00:45:15.500061+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 165008,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-06T03:00:34.470419+00:00",
-      "last_seen_at": "2026-12-09T06:30:58.834912+00:00",
-      "expires_at": "2026-12-23T06:30:58.834912+00:00"
+      "last_seen_at": "2026-12-10T00:45:15.500061+00:00",
+      "expires_at": "2026-12-24T00:45:15.500061+00:00"
     },
     {
       "guid": "01a2427a-14b8-79a0-a673-7dbadc6cdc64",
