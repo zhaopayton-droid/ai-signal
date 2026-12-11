@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "source": "stratechery",
+      "source_name": "Stratechery (Ben Thompson)",
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "published": "2026-12-11T11:00:00+00:00",
+      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify."
+    },
+    {
       "id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "source": "deepmind",
       "source_name": "Google DeepMind",
@@ -100,15 +109,6 @@
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
     },
     {
-      "id": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-      "source": "stratechery",
-      "source_name": "Stratechery (Ben Thompson)",
-      "title": "iOS and AI, The App Inversion, AI Abstraction",
-      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-      "published": "2026-12-09T11:00:00+00:00",
-      "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands."
-    },
-    {
       "id": "https://www.anthropic.com/research/multi-agent-governance",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -119,5 +119,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-11T03:11:55.519389+00:00"
+  "generated_at": "2026-12-11T11:25:33.682345+00:00"
 }

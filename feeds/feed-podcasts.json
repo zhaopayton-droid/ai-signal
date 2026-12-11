@@ -1,6 +1,44 @@
 {
   "podcasts": [
     {
+      "channel": "a16z",
+      "speaker_type": "channel",
+      "domain": "ai",
+      "guid": "63dbece7-ac17-413f-951a-0e3b9169aa17",
+      "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+      "pub_date": "2026-12-11T11:00:00+00:00",
+      "link": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/3f681b05-fa1c-4b6e-b466-bf3df5f73e35/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=3f681b05-fa1c-4b6e-b466-bf3df5f73e35&feed=JGE3yC0V",
+      "audio_bytes": 53927715,
+      "duration": "00:56:10",
+      "description": "<p>AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built.</p><p>Erik Torenberg sits down with Evans and Sinofsky following Evans’ new <i>AI Questions</i> presentation to discuss why AI adoption remains broad but shallow, whether foundation models become commodity infrastructure, and why giving everyone a chatbot is not the same thing as changing how a company works.</p><p>They also get into agentic coding, AI CapEx, jobs, change management, and the shift from automating existing workflows to inventing entirely new ways of working.</p><p><br>Resources:</p><p>Follow Benedict Evans on X: <a href=\"https://x.com/benedictevans\" rel=\"noopener noreferrer\"><u>https://x.com/benedictevans</u></a></p><p>Benedict Evans: <a href=\"https://www.ben-evans.com/\" rel=\"noopener noreferrer\"><u>https://www.ben-evans.com/</u></a></p><p>Follow Steven Sinofsky on X: <a href=\"https://x.com/stevesi\" rel=\"noopener noreferrer\"><u>https://x.com/stevesi</u></a></p><p>Follow Erik Torenberg on X: <a href=\"https://x.com/eriktorenberg\" rel=\"noopener noreferrer\"><u>https://x.com/eriktorenberg</u></a></p><p>Benedict Evans, “AI Questions”: <a href=\"https://www.ben-evans.com/presentations/\" rel=\"noopener noreferrer\"><u>https://www.ben-evans.com/presentations/</u></a></p>\n<p><p><strong>Stay Updated:</strong></p><p>Find a16z on YouTube: <a href=\"https://www.youtube.com/@a16z\">YouTube</a></p><p>Find a16z on <a href=\"https://x.com/a16z\">X</a></p><p>Find a16z on<a href=\"https://www.linkedin.com/company/a16z\"> LinkedIn</a></p><p>Listen to the a16z Show on <a href=\"https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX?si=3E8B3qT9TyiwAHJ7JnaKbg\">Spotify</a></p><p>Listen to the a16z Show on <a href=\"https://podcasts.apple.com/us/podcast/a16z-podcast/id842818711\">Apple Podcasts</a></p><p>Follow our host: <a href=\"https://twitter.com/eriktorenberg\">https:/",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
+      "channel": "Sharp Tech with Ben Thompson",
+      "speaker_type": "channel",
+      "domain": "ai",
+      "guid": "https://sharptech.fm/member/episode/what-apples-getting-wrong-with-i-os-the-scorched-earth-era-of-chip-controls-q-a-on-amazon-ai-tutoring-normie-clarity",
+      "title": "What Apple’s Getting Wrong With iOS, The Scorched Earth Era of Chip Controls, Q&amp;A on Amazon, AI Tutoring, Normie Clarity",
+      "pub_date": "2026-12-11T10:00:47+00:00",
+      "link": "https://sharptech.fm/member/episode/what-apples-getting-wrong-with-i-os-the-scorched-earth-era-of-chip-controls-q-a-on-amazon-ai-tutoring-normie-clarity",
+      "audio_url": "https://sharptech.fm/assets/sharptech0304.mp3?access_token=WtLvUDEHgB7rE4MbAfmDVT",
+      "audio_bytes": 97947547,
+      "duration": "01:41:30",
+      "description": "On today’s show Andrew and Ben begin by talking all things iPhone, including Mark Gurman’s column on the future of iOS, several eras of computing and disruptive leaps, why cloud-based AI is another such leaps for mobile, cultural and economic obstacles to Apple evolution, Ben’s recommendation for Siri, and whether OpenAI will capitalize on the phone form factor for AI before Apple can. From there: Reactions to a misleading framing of Nvidia’s Mellanox acquisition, and Andrew’s column on the under-discussed downsides of Washington’s suddenly zealous approach to comprehensive chip ban enforcement. At the end: Amazon always wins, AI tutoring, a clarification on normie AI use, a couch update, and a word on Christmas tree branding. ",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
       "channel": "Invest Like the Best",
       "speaker_type": "channel",
       "domain": "invest",
@@ -96,25 +134,6 @@
       "transcript_chars": 0
     },
     {
-      "channel": "a16z",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "c0e9f8b0-e7f8-4d73-81d1-4d5f716aa0d0",
-      "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
-      "pub_date": "2026-12-08T11:00:00+00:00",
-      "link": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/65c31d12-4c73-4ae4-a90a-e1ddd5eca777/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=65c31d12-4c73-4ae4-a90a-e1ddd5eca777&feed=JGE3yC0V",
-      "audio_bytes": 22863317,
-      "duration": "00:23:48",
-      "description": "<p>When Jeffrey Katzenberg first saw Pixar’s <i>Luxo Jr.</i>, he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.</p><p>Katzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get <i>Toy Story</i> made, and argues that today’s backlash to AI follows a familiar pattern. His case is not that AI will make movies on its own, but that new tools can dramatically expand what artists are able to make and who can afford to make it.</p><p>He also explains why Silicon Valley and Hollywood need each other, where AI companies have mishandled the story, and why consent, ownership, and compensation have to be part of the next creative era.</p><p><br>Resources:</p><p>Follow Jeffrey Katzenberg on X: <a href=\"https://x.com/jeffreykWNDR\" rel=\"noopener noreferrer\"><u>https://x.com/jeffreykWNDR</u></a></p><p>WndrCo: <a href=\"https://www.wndrco.com/\" rel=\"noopener noreferrer\"><u>https://www.wndrco.com/</u></a></p><p>Referenced in the Episode:</p><p>Jeffrey Katzenberg, “The World is Changing: AI For Creativity”<br><a href=\"https://x.com/jeffreykWNDR/status/2102774995315245469\" rel=\"noopener noreferrer\"><u>https://x.com/jeffreykWNDR/status/2102774995315245469</u></a></p>\n<p><p><strong>Stay Updated:</strong></p><p>Find a16z on YouTube: <a href=\"https://www.youtube.com/@a16z\">YouTube</a></p><p>Find a16z on <a href=\"https://x.com/a16z\">X</a></p><p>Find a16z on<a href=\"https://www.linkedin.com/company/a16z\"> LinkedIn</a></p><p>Listen to the a16z Show on <a href=\"https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX?si=3E8B3qT9TyiwAHJ7JnaKbg\">Spotify</a></p><p>Listen to the a16z Show on <a href=\"https://podcasts.apple.com/us/podcast/a16z-podcast/id842818711\">Apple Podcasts</a></p><p>Follow our host: <a href=\"https://twitter.com/eriktorenberg\">https://twitter.com/eriktorenberg</a></p><p> </p><p>Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": null,
-      "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
       "channel": "moneycontrol",
       "domain": "ai",
       "person": "Jensen Huang",
@@ -134,28 +153,6 @@
       "transcript_url": null,
       "transcript_video_id": "f3_UN0YEfMY",
       "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=f3_UN0YEfMY! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "Sharp Tech Podcast",
-      "domain": "ai",
-      "person": "Ben Thompson",
-      "search_query": "Ben Thompson Stratechery interview",
-      "guid": "yt:GwiK-LkJGv4",
-      "title": "The Future of Shopping, Amazon’s Edge, and Cryptography Concerns | Sharp Tech with Ben Thompson",
-      "pub_date": "2026-12-04T10:00:18+00:00",
-      "pub_date_source": "youtube_page",
-      "publish_date_unverified": false,
-      "first_seen": "2026-12-04T18:53:41.009971+00:00",
-      "link": "https://www.youtube.com/watch?v=GwiK-LkJGv4",
-      "audio_url": "",
-      "duration": "1:31:42",
-      "description": "Andrew Sharp and Ben Thompson spend the first hour on the future of e-commerce. They discuss two New York Times stories on ...",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": "GwiK-LkJGv4",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GwiK-LkJGv4! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
     },
     {
@@ -617,6 +614,51 @@
       "transcript_video_id": "l3z7mDCC4kw",
       "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=l3z7mDCC4kw! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
+    },
+    {
+      "channel": "Sharp Tech Podcast",
+      "domain": "ai",
+      "person": "Ben Thompson",
+      "search_query": "Ben Thompson Stratechery interview",
+      "guid": "yt:GwiK-LkJGv4",
+      "title": "The Future of Shopping, Amazon’s Edge, and Cryptography Concerns | Sharp Tech with Ben Thompson",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-11T11:25:36.195410+00:00",
+      "link": "https://www.youtube.com/watch?v=GwiK-LkJGv4",
+      "audio_url": "",
+      "duration": "1:31:42",
+      "description": "Andrew Sharp and Ben Thompson spend the first hour on the future of e-commerce. They discuss two New York Times stories on ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "GwiK-LkJGv4",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GwiK-LkJGv4! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
+    },
+    {
+      "channel": "YouTube",
+      "domain": "ai",
+      "person": "黃欽勇",
+      "search_query": "黃欽勇 DIGITIMES 專訪",
+      "guid": "yt:12VCR2OKC4A",
+      "title": "'26.12.03【豐富│理財生活通】DIGITIMES黃欽勇談「2027年將是 AI 由規模競賽轉向效率與價值的關鍵一年」",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-11T11:25:36.195410+00:00",
+      "link": "https://www.youtube.com/watch?v=12VCR2OKC4A",
+      "audio_url": "",
+      "duration": "43:58",
+      "description": "",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "12VCR2OKC4A",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=12VCR2OKC4A! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "region": "tw",
+      "transcript_chars": 0
     }
   ],
   "errors": [
@@ -628,5 +670,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-11T03:11:55.519389+00:00"
+  "generated_at": "2026-12-11T11:25:33.682345+00:00"
 }
