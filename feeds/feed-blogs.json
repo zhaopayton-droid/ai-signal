@@ -1,42 +1,5 @@
 {
-  "articles": [
-    {
-      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published": "2026-12-11T19:00:00+00:00",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-    },
-    {
-      "id": "https://stratechery.com/2026/apple-apps-and-ai/",
-      "source": "stratechery",
-      "source_name": "Stratechery (Ben Thompson)",
-      "title": "2026.50: Apple, Apps, and AI",
-      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
-      "published": "2026-12-11T18:00:00+00:00",
-      "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns."
-    },
-    {
-      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "published": "2026-12-11T14:59:34+00:00",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-    },
-    {
-      "id": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-      "source": "stratechery",
-      "source_name": "Stratechery (Ben Thompson)",
-      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-      "published": "2026-12-11T11:00:00+00:00",
-      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify."
-    }
-  ],
+  "articles": [],
   "errors": null,
-  "generated_at": "2026-12-13T09:28:42.784092+00:00"
+  "generated_at": "2026-12-14T01:42:08.217816+00:00"
 }
