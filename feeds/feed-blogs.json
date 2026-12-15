@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+      "source": "stratechery",
+      "source_name": "Stratechery (Ben Thompson)",
+      "title": "The Lakers RSN Deal, The MLB Lockout",
+      "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+      "published": "2026-12-15T11:00:00+00:00",
+      "summary": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything."
+    },
+    {
+      "id": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "2026-12-15T06:00:00+00:00",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "id": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026."
+    },
+    {
+      "id": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing."
+    },
+    {
       "id": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "openai",
       "source_name": "OpenAI",
@@ -44,17 +80,8 @@
       "url": "https://stratechery.com/2026/ai-computers/",
       "published": "2026-12-14T11:45:43+00:00",
       "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices."
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-15T07:29:58.388679+00:00"
+  "generated_at": "2026-12-15T15:56:22.684040+00:00"
 }
