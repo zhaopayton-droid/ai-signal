@@ -1,5 +1,60 @@
 {
-  "articles": [],
+  "articles": [
+    {
+      "id": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "2026-12-14T20:00:00+00:00",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "id": "https://openai.com/index/meet-skydive",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "id": "https://openai.com/index/is-insurance-the-answer",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "id": "https://openai.com/index/preserving-human-understanding",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published": "2026-12-14T12:00:00+00:00",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+    },
+    {
+      "id": "https://stratechery.com/2026/ai-computers/",
+      "source": "stratechery",
+      "source_name": "Stratechery (Ben Thompson)",
+      "title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "published": "2026-12-14T11:45:43+00:00",
+      "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+    }
+  ],
   "errors": null,
-  "generated_at": "2026-12-14T09:52:24.103982+00:00"
+  "generated_at": "2026-12-15T07:29:58.388679+00:00"
 }
