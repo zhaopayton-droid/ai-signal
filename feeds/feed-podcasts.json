@@ -1,6 +1,25 @@
 {
   "podcasts": [
     {
+      "channel": "All-In Podcast",
+      "speaker_type": "channel",
+      "domain": "ai",
+      "guid": "2be9e3fa-fac9-46bc-bdf3-0787b6ac11d2",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "pub_date": "2026-12-16T17:00:00+00:00",
+      "link": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/AUDIO_100_Andy_Jassy_INT.mp3?dest-id=1928300",
+      "audio_bytes": 96863181,
+      "duration": "01:06:31",
+      "description": "<p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(0:00) Amazon CEO Andy Jassy joins Friedberg!</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(1:25) Building AWS and Who Wins Enterprise AI</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(8:54) How AI Is Rewriting Software Engineering</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(13:17) Amazon's AI Stack and the $220B Infrastructure Bet</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(22:28) Power Limits, Data Center Backlash, and the China Race</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(33:15) AI's Near-Term Risk: Cybersecurity and Quantum</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(40:53) Open vs. Closed Models: Who Controls AI?</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(47:16) NYC vs Amazon</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">(57:44) How Amazon Picks Big Bets and Knows When to Quit</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"element\"><span data-slate-string= \"true\">Thanks to our partners for making this possible:</span></p> <p class=\"e-101137-text encore-text-body-medium\" data-encore-id= \"text\" data-slate-node=\"elemen",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "episode_page: text too sparse to be a transcript (3108 chars for 66 min); youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
       "channel": "Lenny's Podcast",
       "speaker_type": "channel",
       "domain": "ai",
@@ -112,25 +131,6 @@
       "transcript_url": null,
       "transcript_video_id": null,
       "transcript_error": "episode_page: text too sparse to be a transcript (3107 chars for 45 min); youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "substack:post:227884920",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "pub_date": "2026-12-13T13:31:59+00:00",
-      "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/227884920/019c7dfa68ae1dcb1e701be7ebe9b7e2.mp3",
-      "audio_bytes": 74366919,
-      "duration": "4648",
-      "description": "<p><strong>Jeff Patton</strong> is the author of <em>User Story Mapping</em>, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB software firms. Instead of what’s changing, this conversation is about what isn’t. Jeff makes the case that the fundamentals of building great products remain the same, and that AI often just lets teams do dumb things faster.</p><p></p><p><strong>We discuss:</strong></p><p>1. Why most product teams live in a “third-world product culture”</p><p>2. The difference between output, outcome, and impact</p><p>3. The two things Jeff looks for in great product teams</p><p>4. Why so many AI products are “dancing bearware”</p><p>5. The real story behind the Agile Manifesto and the original waterfall paper</p><p>6. Why you should stop using the “As a user, I want ...” format</p><p>—</p><p><strong>Brought to you by:</strong></p><p><a target=\"_blank\" href=\"https://workos.com/lenny\"><strong>WorkOS</strong></a>—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more</p><p><a target=\"_blank\" href=\"https://getdx.com/?utm_source=lenny&#38;utm_medium=sponsorship&#38;utm_campaign=q42026\"><strong>DX</strong></a>—Engineering intelligence for the AI era</p><p>—</p><p><strong>Episode transcript:</strong> <a target=\"_blank\" href=\"https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what\">https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what</a></p><p><strong>MCP of all Lenny’s Podcast transcripts: </strong><a target=\"_blank\" href=\"https://lennysdata.com/\">https://lennysdata.com/</a></p><p><strong>Highlights:</strong> <a target=\"_blank\" href=\"https://lennyspodcast.com/mostreplayedmoments\">https://lennyspodcast.com/mostreplayedmoments</a></p><p>—</p><p><strong>Where to find Jeff Patton:</strong></p><p>• X: <a target=\"_blank\" href=\"https://x.com/je",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": null,
-      "transcript_error": "rss_transcript: Client error '403 Forbidden' for url 'https://api.substack.com/feed/podcast/transcript/227884920/86660f3d370e7cae9595d0a60f1b5273.vtt'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; episode_page: text too sparse to be a transcript (7331 chars for 77 min); youtube: No YouTube video id in link",
       "transcript_chars": 0
     },
     {
@@ -757,5 +757,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-16T09:43:01.935647+00:00"
+  "generated_at": "2026-12-16T19:51:04.018883+00:00"
 }
