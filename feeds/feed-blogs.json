@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published": "2026-12-16T20:03:38+00:00",
+      "summary": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details."
+    },
+    {
       "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "source": "deepmind",
       "source_name": "Google DeepMind",
@@ -146,5 +155,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-16T19:51:04.018883+00:00"
+  "generated_at": "2026-12-17T02:04:41.482007+00:00"
 }
