@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-17T02:05:59.378275+00:00",
+  "generated_at": "2026-12-17T16:24:56.638641+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
+      "link": "https://latent.space/p/langchain-agents",
+      "channel": "Latent Space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "pub_date": "2026-12-17T14:07:52+00:00",
+      "transcript_path": "feeds/transcripts/4d90f5c107edf8fac11f744b.txt",
+      "transcript_chars": 101383,
+      "transcript_source": "rss_transcript",
+      "cached_at": "2026-12-17T16:24:56.638641+00:00",
+      "last_seen_at": "2026-12-17T16:24:56.638641+00:00",
+      "expires_at": "2026-12-31T16:24:56.638641+00:00"
+    },
+    {
+      "guid": "01a281bc-e138-7f24-b085-d6ef0c4963a5",
+      "link": "https://latent.space/p/dyno",
+      "channel": "Latent Space",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "pub_date": "2026-12-17T02:22:56+00:00",
+      "transcript_path": "feeds/transcripts/d460320d38050d1ebe595fbe.txt",
+      "transcript_chars": 122025,
+      "transcript_source": "rss_transcript",
+      "cached_at": "2026-12-17T16:24:56.638641+00:00",
+      "last_seen_at": "2026-12-17T16:24:56.638641+00:00",
+      "expires_at": "2026-12-31T16:24:56.638641+00:00"
+    },
+    {
+      "guid": "01a27bac-5d03-711c-b979-513824f283c2",
+      "link": "https://latent.space/p/harbor",
+      "channel": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "pub_date": "2026-12-15T21:51:03+00:00",
+      "transcript_path": "feeds/transcripts/b5697e5b103816e343d81c6f.txt",
+      "transcript_chars": 10992,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-17T16:24:56.638641+00:00",
+      "last_seen_at": "2026-12-17T16:24:56.638641+00:00",
+      "expires_at": "2026-12-31T16:24:56.638641+00:00"
+    },
     {
       "guid": "yt:R_PYLVrZnnw",
       "link": "https://www.youtube.com/watch?v=R_PYLVrZnnw",
