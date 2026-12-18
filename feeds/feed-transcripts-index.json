@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-18T01:16:24.942869+00:00",
+  "generated_at": "2026-12-18T16:09:28.258743+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
+      "link": "https://latent.space/p/atlassian",
+      "channel": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "pub_date": "2026-12-18T15:00:00+00:00",
+      "transcript_path": "feeds/transcripts/6595d586253e56932056894f.txt",
+      "transcript_chars": 10615,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-18T16:09:28.258743+00:00",
+      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
+      "expires_at": "2027-01-01T16:09:28.258743+00:00"
+    },
     {
       "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
       "link": "https://latent.space/p/langchain-agents",
@@ -12,8 +25,8 @@
       "transcript_chars": 101383,
       "transcript_source": "rss_transcript",
       "cached_at": "2026-12-17T16:24:56.638641+00:00",
-      "last_seen_at": "2026-12-17T16:24:56.638641+00:00",
-      "expires_at": "2026-12-31T16:24:56.638641+00:00"
+      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
+      "expires_at": "2027-01-01T16:09:28.258743+00:00"
     },
     {
       "guid": "01a281bc-e138-7f24-b085-d6ef0c4963a5",
@@ -25,8 +38,8 @@
       "transcript_chars": 122025,
       "transcript_source": "rss_transcript",
       "cached_at": "2026-12-17T16:24:56.638641+00:00",
-      "last_seen_at": "2026-12-17T16:24:56.638641+00:00",
-      "expires_at": "2026-12-31T16:24:56.638641+00:00"
+      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
+      "expires_at": "2027-01-01T16:09:28.258743+00:00"
     },
     {
       "guid": "01a27bac-5d03-711c-b979-513824f283c2",
@@ -35,11 +48,11 @@
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "pub_date": "2026-12-15T21:51:03+00:00",
       "transcript_path": "feeds/transcripts/b5697e5b103816e343d81c6f.txt",
-      "transcript_chars": 10992,
+      "transcript_chars": 11001,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-17T16:24:56.638641+00:00",
-      "last_seen_at": "2026-12-17T16:24:56.638641+00:00",
-      "expires_at": "2026-12-31T16:24:56.638641+00:00"
+      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
+      "expires_at": "2027-01-01T16:09:28.258743+00:00"
     },
     {
       "guid": "yt:R_PYLVrZnnw",

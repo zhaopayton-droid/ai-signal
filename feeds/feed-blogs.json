@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "source": "stratechery",
+      "source_name": "Stratechery (Ben Thompson)",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "published": "2026-12-18T11:00:00+00:00",
+      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify."
+    },
+    {
       "id": "https://openai.com/index/global-post-election-report",
       "source": "openai",
       "source_name": "OpenAI",
@@ -35,35 +44,8 @@
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "published": "2026-12-16T20:03:38+00:00",
       "summary": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details."
-    },
-    {
-      "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "published": "2026-12-16T16:00:35+00:00",
-      "summary": "Google introduces Gemini Titanium, a frontier cybersecurity model for vulnerability discovery, patching, and red teaming. See what's new."
-    },
-    {
-      "id": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
-      "source": "stratechery",
-      "source_name": "Stratechery (Ben Thompson)",
-      "title": "Skydive, The Transition Period, Claude Widgets",
-      "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
-      "published": "2026-12-16T11:00:00+00:00",
-      "summary": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple."
-    },
-    {
-      "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "published": "2026-12-16T00:00:00+00:00",
-      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-18T01:15:08.703170+00:00"
+  "generated_at": "2026-12-18T16:08:45.583860+00:00"
 }

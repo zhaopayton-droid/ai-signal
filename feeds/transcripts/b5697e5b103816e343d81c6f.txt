@@ -68,8 +68,8 @@ Past 30 days All time
 1 The Case for AI Systems Engineering
 2 The War Against Slop and an Emerging Weapon to Fight it: Formal Verification
 3 Scaling without Slop
-4 Perplexity hits a $1B revenue run rate, up 4x in 2026
-5 Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double
+4 Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double
+5 Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
 1 The 2025 AI Engineer Reading List
 2 Taste is your moat — with Dylan Field, Figma
 3 The Rise of the AI Engineer
