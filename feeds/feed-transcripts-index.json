@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-18T16:09:28.258743+00:00",
+  "generated_at": "2026-12-19T01:08:44.884660+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "yt:HFvRn3fJ4WU",
+      "link": "https://www.youtube.com/watch?v=HFvRn3fJ4WU",
+      "channel": "Rich Logic",
+      "title": "Sam Altman: We've Entered The Singularity",
+      "pub_date": "",
+      "transcript_path": "feeds/transcripts/e8b17b54b58d087799c95d8f.txt",
+      "transcript_chars": 13943,
+      "transcript_source": "youtube_transcript_api",
+      "cached_at": "2026-12-19T01:08:44.884660+00:00",
+      "last_seen_at": "2026-12-19T01:08:44.884660+00:00",
+      "expires_at": "2027-01-02T01:08:44.884660+00:00"
+    },
     {
       "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
       "link": "https://latent.space/p/atlassian",
@@ -144,19 +157,6 @@
       "cached_at": "2026-12-03T12:27:34.464372+00:00",
       "last_seen_at": "2026-12-05T18:44:35.422213+00:00",
       "expires_at": "2026-12-19T18:44:35.422213+00:00"
-    },
-    {
-      "guid": "https://lexfridman.com/?p=7841",
-      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
-      "channel": "Lex Fridman",
-      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-      "pub_date": "2026-12-01T22:43:29+00:00",
-      "transcript_path": "feeds/transcripts/8d4d2380e46d05a8b90cecfb.txt",
-      "transcript_chars": 248614,
-      "transcript_source": "description_transcript_link",
-      "cached_at": "2026-12-02T07:47:48.849533+00:00",
-      "last_seen_at": "2026-12-04T18:54:44.082178+00:00",
-      "expires_at": "2026-12-18T18:54:44.082178+00:00"
     }
   ]
 }

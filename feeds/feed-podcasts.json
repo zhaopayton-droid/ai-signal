@@ -1,24 +1,23 @@
 {
   "podcasts": [
     {
-      "channel": "Latent Space",
+      "channel": "All-In Podcast",
       "speaker_type": "channel",
       "domain": "ai",
-      "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "pub_date": "2026-12-18T15:00:00+00:00",
-      "link": "https://latent.space/p/atlassian",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3",
-      "audio_bytes": 53579574,
-      "duration": "3343",
-      "description": "<p><b>Why Software Factories Still Need Human Teams</b></p>    <p>Atlassian rebuilt Loom’s Swift desktop app in React just to make product videos. Now a pull request can turn into a demo, and the team can change the language or switch to dark mode without recording it again.</p>    <p>So why does Atlassian co-founder and CEO Mike Cannon-Brookes (<a href=\"https://x.com/mcannonbrookes\">@mcannonbrookes</a>) call fully autonomous software factories “a total bullshit idea”? At <a href=\"https://youtu.be/5AC_gIAjrtg?t=2718\">45:18</a>, he makes the case for a living factory and explains where he still wants a human in the loop.</p>    <p><a href=\"https://youtu.be/5AC_gIAjrtg\"><b>Watch the annotated episode on YouTube</b></a> or jump to <a href=\"https://youtu.be/5AC_gIAjrtg?t=965\">the Loom demo at 16:05</a>.</p>    <p><i>This episode is sponsored by Atlassian.</i></p>    <p>Check out <a href=\"https://fandf.co/4AoFRJ5\">Atlassian&#39;s AI SDLC Index</a> for the latest DX data on how the software development lifecycle is evolving.</p>    <p>For the latest in developer tooling and Atlassian&#39;s innovation, head over to <a href=\"http://jira.dev/\">jira.dev</a>.</p>    <p>When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later, the question behind that ticker is still a good one. How do you get a team to work together when some of its members are agents?</p>    <p><b>In this episode</b></p>   <ul>\n<li><p>Inside Eduardo Sonnino and David Hoang’s <a href=\"https://www.proofofconcept.pub/p/building-story-factory\">Story Factory</a> and the pixel-perfect Loom replica (16:05)</p></li>\n<li><p>Bringing an agent to a meeting vs. sending it in your place</p></li>\n<li><p>How Jira connects specs and team decisions to Claude Code, Codex and Cursor</p></li>\n<li><p>How <a href=\"https://www.atlassian.com/platform/teamwork-graph\">Teamwork Graph</a> picks the context for one Jira issue and Rovo makes it searchable across apps",
-      "transcript_available": true,
-      "transcript_source": "episode_page",
-      "transcript_url": "https://latent.space/p/atlassian/",
+      "guid": "d9f3c696-ac10-49e2-a5a7-b86cae0625cb",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "pub_date": "2026-12-19T00:45:00+00:00",
+      "link": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
+      "audio_bytes": 111872800,
+      "duration": "01:17:42",
+      "description": "<p>(0:00) Bestie intros!</p> <p>(0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem</p> <p>(23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction</p> <p>(40:35) Mamdani scores big win over Amazon in NYC over DSP drivers</p> <p>(49:55) Reacting to Warren Buffett's leaked $160B will</p> <p>Follow the besties:</p> <p><a href=\"https://x.com/chamath\">https://x.com/chamath</a></p> <p><a href=\"https://x.com/Jason\">https://x.com/Jason</a></p> <p><a href= \"https://x.com/DavidSacks\">https://x.com/DavidSacks</a></p> <p><a href= \"https://x.com/friedberg\">https://x.com/friedberg</a></p> <p>Follow on X:</p> <p><a href= \"https://x.com/theallinpod\">https://x.com/theallinpod</a></p> <p>Follow on Instagram:</p> <p><a href= \"https://www.instagram.com/theallinpod\">https://www.instagram.com/theallinpod</a></p> <p>Follow on TikTok:</p> <p><a href= \"https://www.tiktok.com/@allin\">https://www.tiktok.com/@allin</a></p> <p>Follow on LinkedIn:</p> <p><a href= \"https://www.linkedin.com/company/allinpod\">https://www.linkedin.com/company/allinpod</a></p> <p>Intro Music Credit:</p> <p><a href=\"https://rb.gy/tppkzl\">https://rb.gy/tppkzl</a></p> <p><a href= \"https://x.com/yung_spielburg\">https://x.com/yung_spielburg</a></p> <p>Intro Video Credit:</p> <p><a href= \"https://x.com/TheZachEffect\">https://x.com/TheZachEffect</a></p> <p>Referenced in the show:</p> <p><a href= \"https://x.com/CBSNews/status/2129988082686476612\">https://x.com/CBSNews/status/2129988082686476612</a></p> <p><a href= \"https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html\"> https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html</a></p> <p><a href= \"https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html\"> https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-09154",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
       "transcript_video_id": null,
-      "transcript_error": null,
-      "transcript_path": "feeds/transcripts/6595d586253e56932056894f.txt",
-      "transcript_chars": 10615
+      "transcript_error": "episode_page: text too sparse to be a transcript (3253 chars for 77 min); youtube: No YouTube video id in link",
+      "transcript_chars": 0
     },
     {
       "channel": "a16z",
@@ -59,26 +58,6 @@
       "transcript_chars": 0
     },
     {
-      "channel": "Latent Space",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "pub_date": "2026-12-17T14:07:52+00:00",
-      "link": "https://latent.space/p/langchain-agents",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3",
-      "audio_bytes": 77237357,
-      "duration": "4790",
-      "description": "<p>Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...</p>",
-      "transcript_available": true,
-      "transcript_source": "rss_transcript",
-      "transcript_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a28361-39f7-7637-b2f4-a532cd18bd3a.vtt",
-      "transcript_video_id": null,
-      "transcript_error": null,
-      "transcript_path": "feeds/transcripts/4d90f5c107edf8fac11f744b.txt",
-      "transcript_chars": 101383
-    },
-    {
       "channel": "No Priors",
       "speaker_type": "channel",
       "domain": "ai",
@@ -117,26 +96,6 @@
       "transcript_chars": 0
     },
     {
-      "channel": "Latent Space",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "01a281bc-e138-7f24-b085-d6ef0c4963a5",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "pub_date": "2026-12-17T02:22:56+00:00",
-      "link": "https://latent.space/p/dyno",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3",
-      "audio_bytes": 111302373,
-      "duration": "6951",
-      "description": "<p>What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...</p>",
-      "transcript_available": true,
-      "transcript_source": "rss_transcript",
-      "transcript_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a281c7-9b45-7b13-acdd-81a49fb54bfd.vtt",
-      "transcript_video_id": null,
-      "transcript_error": null,
-      "transcript_path": "feeds/transcripts/d460320d38050d1ebe595fbe.txt",
-      "transcript_chars": 122025
-    },
-    {
       "channel": "All-In Podcast",
       "speaker_type": "channel",
       "domain": "ai",
@@ -154,26 +113,6 @@
       "transcript_video_id": null,
       "transcript_error": "episode_page: text too sparse to be a transcript (3108 chars for 66 min); youtube: No YouTube video id in link",
       "transcript_chars": 0
-    },
-    {
-      "channel": "Latent Space",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "01a27bac-5d03-711c-b979-513824f283c2",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "pub_date": "2026-12-15T21:51:03+00:00",
-      "link": "https://latent.space/p/harbor",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
-      "audio_bytes": 54407068,
-      "duration": "3395",
-      "description": "<p>How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin ( https://x.com/Rosierosiiiie/status/2132277375010533646 ), a Har...</p>",
-      "transcript_available": true,
-      "transcript_source": "episode_page",
-      "transcript_url": "https://latent.space/p/harbor/",
-      "transcript_video_id": null,
-      "transcript_error": null,
-      "transcript_path": "feeds/transcripts/b5697e5b103816e343d81c6f.txt",
-      "transcript_chars": 11001
     },
     {
       "channel": "SemiAnalysis",
@@ -693,12 +632,13 @@
       "audio_url": "",
       "duration": "15:47",
       "description": "Sam Altman says we've entered the singularity, the moment AI starts improving itself faster than anyone can predict. Dario Amodei ...",
-      "transcript_available": false,
-      "transcript_source": null,
+      "transcript_available": true,
+      "transcript_source": "youtube_transcript_api",
       "transcript_url": null,
       "transcript_video_id": "HFvRn3fJ4WU",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=HFvRn3fJ4WU! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_chars": 0
+      "transcript_error": null,
+      "transcript_chars": 13943,
+      "transcript_path": "feeds/transcripts/e8b17b54b58d087799c95d8f.txt"
     },
     {
       "channel": "Forward Future",
@@ -723,12 +663,14 @@
       "transcript_chars": 0
     }
   ],
-  "errors": null,
+  "errors": [
+    "Latent Space: https://api.substack.com/feed/podcast/1084089.rss attempt 1/3: Client error '403 Forbidden' for url 'https://api.substack.com/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 | https://www.latent.space/feed/podcast/1084089.rss attempt 1/3: Client error '404 Not Found' for url 'https://latent.space/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  ],
   "local_import": {
     "candidates": 0,
     "added": 0,
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-18T16:08:45.583860+00:00"
+  "generated_at": "2026-12-19T01:07:33.553430+00:00"
 }
