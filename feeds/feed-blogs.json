@@ -46,6 +46,15 @@
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
     },
     {
+      "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+    },
+    {
       "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "openai",
       "source_name": "OpenAI",
@@ -64,15 +73,6 @@
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
     },
     {
-      "id": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-      "source": "stratechery",
-      "source_name": "Stratechery (Ben Thompson)",
-      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-      "published": "2026-12-17T11:00:00+00:00",
-      "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means."
-    },
-    {
       "id": "https://www.anthropic.com/research/progress-on-flashprove",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -83,5 +83,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-19T01:07:33.553430+00:00"
+  "generated_at": "2026-12-19T15:25:53.522770+00:00"
 }
