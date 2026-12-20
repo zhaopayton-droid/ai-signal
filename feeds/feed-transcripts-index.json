@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:26:53.050918+00:00",
+  "generated_at": "2026-12-20T00:32:37.323609+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 13943,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-19T01:08:44.884660+00:00",
-      "last_seen_at": "2026-12-19T15:26:53.050918+00:00",
-      "expires_at": "2027-01-02T15:26:53.050918+00:00"
+      "last_seen_at": "2026-12-20T00:32:37.323609+00:00",
+      "expires_at": "2027-01-03T00:32:37.323609+00:00"
     },
     {
       "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
@@ -81,58 +81,6 @@
       "expires_at": "2026-12-24T10:12:53.848881+00:00"
     },
     {
-      "guid": "01a2427a-14b8-79a0-a673-7dbadc6cdc64",
-      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
-      "channel": "Latent Space",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "pub_date": "2026-12-04T19:38:29+00:00",
-      "transcript_path": "feeds/transcripts/b4052e6f7b5504240f2bb320.txt",
-      "transcript_chars": 105679,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-05T18:44:35.422213+00:00",
-      "last_seen_at": "2026-12-05T18:44:35.422213+00:00",
-      "expires_at": "2026-12-19T18:44:35.422213+00:00"
-    },
-    {
-      "guid": "01a2423f-00a7-79b0-bbe7-94b86bb3c8ae",
-      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
-      "channel": "Latent Space",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "pub_date": "2026-12-04T18:24:42+00:00",
-      "transcript_path": "feeds/transcripts/5648ce707110b6b107dada7e.txt",
-      "transcript_chars": 153861,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-05T18:44:35.422213+00:00",
-      "last_seen_at": "2026-12-05T18:44:35.422213+00:00",
-      "expires_at": "2026-12-19T18:44:35.422213+00:00"
-    },
-    {
-      "guid": "01a23f3d-c179-714f-b133-e0927c964c0d",
-      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
-      "channel": "Latent Space",
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "pub_date": "2026-12-04T04:16:07+00:00",
-      "transcript_path": "feeds/transcripts/2b7766487ee9d758c8fb7498.txt",
-      "transcript_chars": 78981,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-05T18:44:35.422213+00:00",
-      "last_seen_at": "2026-12-05T18:44:35.422213+00:00",
-      "expires_at": "2026-12-19T18:44:35.422213+00:00"
-    },
-    {
-      "guid": "01a239ac-d265-7df0-b662-80ddbf84da4e",
-      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
-      "channel": "Latent Space",
-      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "pub_date": "2026-12-03T02:15:24+00:00",
-      "transcript_path": "feeds/transcripts/bef45df98408f7d85f5e8184.txt",
-      "transcript_chars": 103854,
-      "transcript_source": "rss_transcript",
-      "cached_at": "2026-12-05T18:44:35.422213+00:00",
-      "last_seen_at": "2026-12-05T18:44:35.422213+00:00",
-      "expires_at": "2026-12-19T18:44:35.422213+00:00"
-    },
-    {
       "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
       "link": "https://deepmind.com/podcast",
       "channel": "Google DeepMind Podcast",
@@ -144,19 +92,6 @@
       "cached_at": "2026-12-03T21:23:36.673151+00:00",
       "last_seen_at": "2026-12-06T03:00:34.470419+00:00",
       "expires_at": "2026-12-20T03:00:34.470419+00:00"
-    },
-    {
-      "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "channel": "Dwarkesh Patel",
-      "title": "Anthropic & OpenAI should release their secret internal models",
-      "pub_date": "2026-12-02T19:23:03+00:00",
-      "transcript_path": "feeds/transcripts/dc13d64124670547901d2b3c.txt",
-      "transcript_chars": 26333,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-03T12:27:34.464372+00:00",
-      "last_seen_at": "2026-12-05T18:44:35.422213+00:00",
-      "expires_at": "2026-12-19T18:44:35.422213+00:00"
     }
   ]
 }
