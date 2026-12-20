@@ -1,33 +1,6 @@
 {
   "articles": [
     {
-      "id": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-    },
-    {
-      "id": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    },
-    {
-      "id": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
       "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -40,5 +13,5 @@
   "errors": [
     "Stratechery (Ben Thompson): Client error '403 Forbidden' for url 'https://stratechery.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
-  "generated_at": "2026-12-20T00:31:31.961733+00:00"
+  "generated_at": "2026-12-20T15:37:43.995767+00:00"
 }

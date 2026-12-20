@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:32:37.323609+00:00",
+  "generated_at": "2026-12-20T15:38:32.183484+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 13943,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-19T01:08:44.884660+00:00",
-      "last_seen_at": "2026-12-20T00:32:37.323609+00:00",
-      "expires_at": "2027-01-03T00:32:37.323609+00:00"
+      "last_seen_at": "2026-12-20T15:38:32.183484+00:00",
+      "expires_at": "2027-01-03T15:38:32.183484+00:00"
     },
     {
       "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
@@ -79,19 +79,6 @@
       "cached_at": "2026-12-06T03:00:34.470419+00:00",
       "last_seen_at": "2026-12-10T10:12:53.848881+00:00",
       "expires_at": "2026-12-24T10:12:53.848881+00:00"
-    },
-    {
-      "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
-      "link": "https://deepmind.com/podcast",
-      "channel": "Google DeepMind Podcast",
-      "title": "Reading between the data: AI & economic growth",
-      "pub_date": "2026-12-03T18:24:11+00:00",
-      "transcript_path": "feeds/transcripts/1a2512f4e0aa1ff17fb6113a.txt",
-      "transcript_chars": 18629,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-03T21:23:36.673151+00:00",
-      "last_seen_at": "2026-12-06T03:00:34.470419+00:00",
-      "expires_at": "2026-12-20T03:00:34.470419+00:00"
     }
   ]
 }
