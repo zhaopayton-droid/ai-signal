@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-20T15:38:32.183484+00:00",
+  "generated_at": "2026-12-21T00:57:43.810473+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "https://lexfridman.com/?p=7849",
+      "link": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+      "channel": "Lex Fridman",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "pub_date": "2026-12-20T22:41:25+00:00",
+      "transcript_path": "feeds/transcripts/a163d2a22d28de913e62670d.txt",
+      "transcript_chars": 170686,
+      "transcript_source": "description_transcript_link",
+      "cached_at": "2026-12-21T00:57:43.810473+00:00",
+      "last_seen_at": "2026-12-21T00:57:43.810473+00:00",
+      "expires_at": "2027-01-04T00:57:43.810473+00:00"
+    },
     {
       "guid": "yt:HFvRn3fJ4WU",
       "link": "https://www.youtube.com/watch?v=HFvRn3fJ4WU",
@@ -12,8 +25,8 @@
       "transcript_chars": 13943,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-19T01:08:44.884660+00:00",
-      "last_seen_at": "2026-12-20T15:38:32.183484+00:00",
-      "expires_at": "2027-01-03T15:38:32.183484+00:00"
+      "last_seen_at": "2026-12-21T00:57:43.810473+00:00",
+      "expires_at": "2027-01-04T00:57:43.810473+00:00"
     },
     {
       "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
