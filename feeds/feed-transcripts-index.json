@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:57:43.810473+00:00",
+  "generated_at": "2026-12-21T19:45:41.964638+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 170686,
       "transcript_source": "description_transcript_link",
       "cached_at": "2026-12-21T00:57:43.810473+00:00",
-      "last_seen_at": "2026-12-21T00:57:43.810473+00:00",
-      "expires_at": "2027-01-04T00:57:43.810473+00:00"
+      "last_seen_at": "2026-12-21T19:45:41.964638+00:00",
+      "expires_at": "2027-01-04T19:45:41.964638+00:00"
     },
     {
       "guid": "yt:HFvRn3fJ4WU",
@@ -25,8 +25,8 @@
       "transcript_chars": 13943,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-19T01:08:44.884660+00:00",
-      "last_seen_at": "2026-12-21T00:57:43.810473+00:00",
-      "expires_at": "2027-01-04T00:57:43.810473+00:00"
+      "last_seen_at": "2026-12-21T19:45:41.964638+00:00",
+      "expires_at": "2027-01-04T19:45:41.964638+00:00"
     },
     {
       "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
