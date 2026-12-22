@@ -1,25 +1,6 @@
 {
   "podcasts": [
     {
-      "channel": "Latent Space",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "01a298e4-0569-7497-a487-d4a00115cc84",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "pub_date": "2026-12-21T16:00:00+00:00",
-      "link": "https://latent.space/p/yc-ai",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
-      "audio_bytes": 66208891,
-      "duration": "4120",
-      "description": "<p><b>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.</b></p>    <p><a href=\"https://youtu.be/Jb9useQG_TE\">Watch the full conversation on YouTube.</a></p>    <p><b>In this episode</b></p>   <ul>\n<li><p>Why YC’s codebase blew past 4 million lines</p></li>\n<li><p>How Bookface evolved into a suite of software for founders</p></li>\n<li><p>Most YC partners are writing code again</p></li>\n<li><p>YC becoming an early customer of its own startups</p></li>\n<li><p>Building AI avatars of YC partners</p></li>\n<li><p>GPU access for YC startups and data centers in space</p></li>\n<li><p>How founders can go from zero to $2M ARR during a YC batch</p></li>\n<li><p>Why founders can now pivot several times in one batch</p></li>\n<li><p>Hard tech’s growing share of YC startups</p></li>\n</ul>    <p><b>Chapters</b></p>    <p>0:00 Cold open<br>0:48 Introducing Jared Friedman<br>1:45 The viral YC codebase chart<br>4:49 How YC built its internal software<br>6:03 Inside Bookface<br>12:43 Software tools for founders<br>17:28 YC partners writing code<br>20:57 YC as a customer<br>24:38 AI avatars of YC partners<br>36:37 GPU access<br>43:19 StarCloud<br>46:10 AI-native startup batches<br>49:11 Faster pivots<br>57:48 Agent Phone<br>1:01:46 Hard tech’s rise</p>    <p><a href=\"https://x.com/snowmaker\">Jared Friedman</a> · <a href=\"https://www.ycombinator.com/\">Y Combinator</a></p>",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": null,
-      "transcript_error": "rss_transcript: Fetched text was too short or did not look like a transcript (78439 chars); episode_page: text too sparse to be a transcript (9388 chars for 68 min); youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
       "channel": "a16z",
       "speaker_type": "channel",
       "domain": "ai",
@@ -151,25 +132,6 @@
       "transcript_url": null,
       "transcript_video_id": null,
       "transcript_error": "episode_page: Spotify/Anchor catalog pages are show notes, not transcripts; youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "All-In Podcast",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "d9f3c696-ac10-49e2-a5a7-b86cae0625cb",
-      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
-      "pub_date": "2026-12-19T00:45:00+00:00",
-      "link": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
-      "audio_bytes": 111872800,
-      "duration": "01:17:42",
-      "description": "<p>(0:00) Bestie intros!</p> <p>(0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem</p> <p>(23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction</p> <p>(40:35) Mamdani scores big win over Amazon in NYC over DSP drivers</p> <p>(49:55) Reacting to Warren Buffett's leaked $160B will</p> <p>Follow the besties:</p> <p><a href=\"https://x.com/chamath\">https://x.com/chamath</a></p> <p><a href=\"https://x.com/Jason\">https://x.com/Jason</a></p> <p><a href= \"https://x.com/DavidSacks\">https://x.com/DavidSacks</a></p> <p><a href= \"https://x.com/friedberg\">https://x.com/friedberg</a></p> <p>Follow on X:</p> <p><a href= \"https://x.com/theallinpod\">https://x.com/theallinpod</a></p> <p>Follow on Instagram:</p> <p><a href= \"https://www.instagram.com/theallinpod\">https://www.instagram.com/theallinpod</a></p> <p>Follow on TikTok:</p> <p><a href= \"https://www.tiktok.com/@allin\">https://www.tiktok.com/@allin</a></p> <p>Follow on LinkedIn:</p> <p><a href= \"https://www.linkedin.com/company/allinpod\">https://www.linkedin.com/company/allinpod</a></p> <p>Intro Music Credit:</p> <p><a href=\"https://rb.gy/tppkzl\">https://rb.gy/tppkzl</a></p> <p><a href= \"https://x.com/yung_spielburg\">https://x.com/yung_spielburg</a></p> <p>Intro Video Credit:</p> <p><a href= \"https://x.com/TheZachEffect\">https://x.com/TheZachEffect</a></p> <p>Referenced in the show:</p> <p><a href= \"https://x.com/CBSNews/status/2129988082686476612\">https://x.com/CBSNews/status/2129988082686476612</a></p> <p><a href= \"https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html\"> https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html</a></p> <p><a href= \"https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html\"> https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-09154",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": null,
-      "transcript_error": "episode_page: text too sparse to be a transcript (3253 chars for 77 min); youtube: No YouTube video id in link",
       "transcript_chars": 0
     },
     {
@@ -537,12 +499,13 @@
       "audio_url": "",
       "duration": "19:24",
       "description": "Google DeepMind CEO and Nobel Prize-winning AI researcher Demis Hassabis delivers a chilling warning about the future of ...",
-      "transcript_available": false,
-      "transcript_source": null,
+      "transcript_available": true,
+      "transcript_source": "youtube_transcript_api",
       "transcript_url": null,
       "transcript_video_id": "RaxhwmY0wIg",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=RaxhwmY0wIg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_chars": 0
+      "transcript_error": null,
+      "transcript_chars": 20522,
+      "transcript_path": "feeds/transcripts/27bdbf9a18c3f3a73981d71c.txt"
     },
     {
       "channel": "Palantir",
@@ -609,10 +572,55 @@
       "transcript_video_id": "fZyvwjfDbfg",
       "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fZyvwjfDbfg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
+    },
+    {
+      "channel": "Firstpost",
+      "domain": "ai",
+      "person": "Jensen Huang",
+      "search_query": "Jensen Huang interview",
+      "guid": "yt:FI6nLk1T6V4",
+      "title": "Jensen Huang LIVE: 'Yes, I Did...': Nvidia CEO Blurts Out Shocking Confession In Intense Grilling",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-22T03:03:19.558552+00:00",
+      "link": "https://www.youtube.com/watch?v=FI6nLk1T6V4",
+      "audio_url": "",
+      "duration": "11:24:11",
+      "description": "Nvidia CEO Jensen Huang is facing renewed scrutiny after reports revealed that he admitted to having sexual relationships with ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "FI6nLk1T6V4",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=FI6nLk1T6V4! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
+    },
+    {
+      "channel": "Secret Hollywood",
+      "domain": "ai",
+      "person": "Jensen Huang",
+      "search_query": "Jensen Huang interview",
+      "guid": "yt:wAMhCm7WZ60",
+      "title": "At 65, Jensen Huang's Wife Finally Speaks Out About the Love Story Behind NVIDIA",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-22T03:03:19.558552+00:00",
+      "link": "https://www.youtube.com/watch?v=wAMhCm7WZ60",
+      "audio_url": "",
+      "duration": "18:58",
+      "description": "At 65, Jensen Huang's Wife Finally Speaks Out About the Love Story Behind NVIDIA At 65, NVIDIA CEO Jensen Huang has built ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "wAMhCm7WZ60",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wAMhCm7WZ60! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
     }
   ],
   "errors": [
-    "Naval: https://nav.al/feed attempt 1/3: Client error '403 Forbidden' for url 'https://nav.al/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    "Naval: https://nav.al/feed attempt 1/3: Client error '403 Forbidden' for url 'https://nav.al/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "Latent Space: https://api.substack.com/feed/podcast/1084089.rss attempt 1/3: Client error '403 Forbidden' for url 'https://api.substack.com/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 | https://www.latent.space/feed/podcast/1084089.rss attempt 1/3: Client error '404 Not Found' for url 'https://latent.space/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   ],
   "local_import": {
     "candidates": 0,
@@ -620,5 +628,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-21T19:44:51.763051+00:00"
+  "generated_at": "2026-12-22T03:03:16.662147+00:00"
 }
