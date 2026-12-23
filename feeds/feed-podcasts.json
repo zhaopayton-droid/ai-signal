@@ -1,6 +1,44 @@
 {
   "podcasts": [
     {
+      "channel": "a16z",
+      "speaker_type": "channel",
+      "domain": "ai",
+      "guid": "dafab045-89f8-4f02-ba02-5fece80ddbe1",
+      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "pub_date": "2026-12-23T11:00:00+00:00",
+      "link": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd&feed=JGE3yC0V",
+      "audio_bytes": 75578836,
+      "duration": "01:18:43",
+      "description": "<p>For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse” in <i>Snow Crash</i> three decades earlier and was then building Lamina1, a blockchain project designed around creators.</p><p>Neal discusses what a metaverse actually requires, the roles of gaming and AR/VR, interoperability, incentives, AI, and digital ownership, as well as the design choices involved in turning ideas from science fiction into real technology.</p><p><br>Resources:</p><p>Follow Neal Stephenson on X: <a href=\"https://twitter.com/nealstephenson\" rel=\"noopener noreferrer\"><u>https://twitter.com/nealstephenson</u></a></p>\n<p><p><strong>Stay Updated:</strong></p><p>Find a16z on YouTube: <a href=\"https://www.youtube.com/@a16z\">YouTube</a></p><p>Find a16z on <a href=\"https://x.com/a16z\">X</a></p><p>Find a16z on<a href=\"https://www.linkedin.com/company/a16z\"> LinkedIn</a></p><p>Listen to the a16z Show on <a href=\"https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX?si=3E8B3qT9TyiwAHJ7JnaKbg\">Spotify</a></p><p>Listen to the a16z Show on <a href=\"https://podcasts.apple.com/us/podcast/a16z-podcast/id842818711\">Apple Podcasts</a></p><p>Follow our host: <a href=\"https://twitter.com/eriktorenberg\">https://twitter.com/eriktorenberg</a></p><p> </p><p>Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.</p></p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
+      "channel": "The Acquirers Podcast",
+      "speaker_type": "channel",
+      "domain": "invest",
+      "guid": "1028c6f4-a221-4542-a565-8e6ff6fcf665",
+      "title": "4 Beaten-Down Stocks We're Looking at Right Now",
+      "pub_date": "2026-12-23T08:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/4-Beaten-Down-Stocks-Were-Looking-at-Right-Now-e3urab5",
+      "audio_url": "https://traffic.megaphone.fm/APO2599774914.mp3",
+      "audio_bytes": 32053504,
+      "duration": "00:33:01",
+      "description": "<p>Uber is down roughly 30% as Tesla and Waymo threaten to disrupt the ridesharing business. But what if autonomous vehicles ultimately make Uber more valuable?In this year-end episode of Value &amp; Vol, Tobias Carlisle and Tim Travis discuss the growing disconnect between market sentiment and underlying business fundamentals, and where they&#39;re finding opportunities amid rising volatility.From insurance companies trading at nearly half tangible book value to casino real estate and struggling financial stocks, we examine what the market might be getting wrong.We also discuss why even a correct investment thesis can take years to pay off, why companies so often buy back their shares at precisely the wrong time, and what investors can learn from legendary capital allocator Henry Singleton.In this episode:- What extreme volatility tells us about market sentiment- Selling puts when fear drives up option premiums- Assured Guaranty (AGO) at 53% of tangible book value- Ally Financial (ALLY) and opportunities in banking- VICI Properties (VICI) and the future of Las Vegas- Uber (UBER) versus Tesla and Waymo- Nvidia and the psychology of momentum investing- Why companies buy back stock at peak earnings- The psychological challenge of being right too early- SpaceX, Trump Accounts and investing for the next generationVALUE OPTIONS LETTER(Affiliate link: we earn a commission if you subscribe.)https://valueoptionsletter.com/a/tobias-carlisle**CHAPTERS**00:00 Market Volatility and Selling Put Options 01:20 Does the Fear &amp; Greed Index Still Work? 03:04 The Commercial Real Estate Bust  04:08 Assured Guaranty (AGO) at 53% of Tangible Book  05:19 Ally Financial (ALLY) — A Banking Bargain?  06:50 Are Bank Stocks Finally Cheap?  07:49 Credit Risks and Private Equity Troubles  09:10 Why Banks Are Stronger Than Before 2008  10:49 How the Yield Curve Affects Bank Profits  13:02 Sam Bankman-Fried, FTX and The Altruists  15:27 VICI Properties — Betting on Las Vegas  18:11 Inflation a",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "episode_page: Spotify/Anchor catalog pages are show notes, not transcripts; youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
       "channel": "Dwarkesh Patel",
       "speaker_type": "channel",
       "domain": "ai",
@@ -36,7 +74,7 @@
       "transcript_source": null,
       "transcript_url": null,
       "transcript_video_id": null,
-      "transcript_error": "rss_transcript: Client error '403 Forbidden' for url 'https://api.substack.com/feed/podcast/transcript/228761111/258c8a9c93ef65095de39e96e1557804.vtt'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; episode_page: text too sparse to be a transcript (4787 chars for 72 min); youtube: No YouTube video id in link",
+      "transcript_error": "rss_transcript: Fetched text was too short or did not look like a transcript (72458 chars); episode_page: text too sparse to be a transcript (4787 chars for 72 min); youtube: No YouTube video id in link",
       "transcript_chars": 0
     },
     {
@@ -50,7 +88,7 @@
       "audio_url": "https://traffic.megaphone.fm/CLS8582811518.mp3",
       "audio_bytes": 0,
       "duration": "4813",
-      "description": "My guest today is Jeremy Stern, the editor-in-chief of Colossus. Over lunch, he and I were trying to put into words what we could spend the next few decades studying together. The phrase he landed on was \"human excellence.\"\n\nWhen I asked him who best embodied that idea, he told me about David, a bomb technician from East Texas who served alongside him in the Army. David turned down every chance to become an officer so he could devote himself to his craft. We begin with that story and what Jeremy believes Leo Tolstoy could have learned from David.\n\nLater, I ask Jeremy what would make him proudest when he looks back on Colossus. He gives me two answers and says they're in conflict. He wants us to have chosen the people the world will still care about in 100 years. And he wants the stories to be so good that readers don't care who they're about.\n\nFor Jeremy, it's because a great profile lets you spend time with two people, the subject and the writer. And if AI does the writing, you lose the person who keeps you coming back.\n\nI've loved working with Jeremy these past two years. I hope you enjoy his company as much as I do.\n\nFor the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠⁠.\n\n-----\n\nBecome a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus.\n\n-----\n\nTrusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer ",
+      "description": "My guest today is Jeremy Stern, the editor-in-chief of Colossus. Over lunch, he and I were trying to put into words what we could spend the next few decades studying together. The phrase he landed on was \"human excellence.\"\n\nWhen I asked him who best embodied that idea, he told me about David, a bomb technician from East Texas who served alongside him in the Army. David turned down every chance to become an officer so he could devote himself to his craft. We begin with that story and what Jeremy believes Leo Tolstoy could have learned from David.\n\nLater, I ask Jeremy what would make him proudest when he looks back on Colossus. He gives me two answers and says they're in conflict. He wants us to have chosen the people the world will still care about in 100 years. And he wants the stories to be so good that readers don't care who they're about.\n\nFor Jeremy, it's because a great profile lets you spend time with two people, the subject and the writer. And if AI does the writing, you lose the person who keeps you coming back.\n\nI've loved working with Jeremy these past two years. I hope you enjoy his company as much as I do.\n\nFor the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠⁠.\n\n-----\n\nBecome a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠⁠⁠ to sign up for free.\n\n-----\n\nTrusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you ",
       "transcript_available": false,
       "transcript_source": null,
       "transcript_url": null,
@@ -74,7 +112,7 @@
       "transcript_source": null,
       "transcript_url": null,
       "transcript_video_id": "Dy6dDEL0MAE",
-      "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Dy6dDEL0MAE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_error": "episode_page: Client error '429 Too Many Requests' for url 'https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DDy6dDEL0MAE&q=EgQDKp2PGLuAsNkGIjCXuMk56jkmb7B-RREJ5LDFvDeH5nQfb2J0EoLP04zUFRd3FLX67vdAeTCSIrEN6W0yAnJSWgFDYITyw6O29MCo7gE'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; youtube: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Dy6dDEL0MAE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
     },
     {
@@ -113,6 +151,25 @@
       "transcript_url": null,
       "transcript_video_id": null,
       "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
+      "channel": "Latent Space",
+      "speaker_type": "channel",
+      "domain": "ai",
+      "guid": "01a298e4-0569-7497-a487-d4a00115cc84",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "pub_date": "2026-12-21T16:00:00+00:00",
+      "link": "https://latent.space/p/yc-ai",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
+      "audio_bytes": 66208891,
+      "duration": "4120",
+      "description": "<p><b>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.</b></p>    <p><a href=\"https://youtu.be/Jb9useQG_TE\">Watch the full conversation on YouTube.</a></p>    <p><b>In this episode</b></p>   <ul>\n<li><p>Why YC’s codebase blew past 4 million lines</p></li>\n<li><p>How Bookface evolved into a suite of software for founders</p></li>\n<li><p>Most YC partners are writing code again</p></li>\n<li><p>YC becoming an early customer of its own startups</p></li>\n<li><p>Building AI avatars of YC partners</p></li>\n<li><p>GPU access for YC startups and data centers in space</p></li>\n<li><p>How founders can go from zero to $2M ARR during a YC batch</p></li>\n<li><p>Why founders can now pivot several times in one batch</p></li>\n<li><p>Hard tech’s growing share of YC startups</p></li>\n</ul>    <p><b>Chapters</b></p>    <p>0:00 Cold open<br>0:48 Introducing Jared Friedman<br>1:45 The viral YC codebase chart<br>4:49 How YC built its internal software<br>6:03 Inside Bookface<br>12:43 Software tools for founders<br>17:28 YC partners writing code<br>20:57 YC as a customer<br>24:38 AI avatars of YC partners<br>36:37 GPU access<br>43:19 StarCloud<br>46:10 AI-native startup batches<br>49:11 Faster pivots<br>57:48 Agent Phone<br>1:01:46 Hard tech’s rise</p>    <p><a href=\"https://x.com/snowmaker\">Jared Friedman</a> · <a href=\"https://www.ycombinator.com/\">Y Combinator</a></p>",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "rss_transcript: Fetched text was too short or did not look like a transcript (78439 chars); episode_page: text too sparse to be a transcript (9374 chars for 68 min); youtube: No YouTube video id in link",
       "transcript_chars": 0
     },
     {
@@ -228,72 +285,6 @@
       "transcript_url": null,
       "transcript_video_id": null,
       "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "DigitalFoundry",
-      "domain": "ai",
-      "person": "Demis Hassabis",
-      "search_query": "Demis Hassabis interview",
-      "guid": "yt:U6PNWT8GHhM",
-      "title": "Demis Hassabis: Google Invented 90% of Today's AI. OpenAI Scaled It.",
-      "pub_date": "",
-      "pub_date_source": "unverified",
-      "publish_date_unverified": true,
-      "first_seen": "2026-12-16T09:43:04.470074+00:00",
-      "link": "https://www.youtube.com/watch?v=U6PNWT8GHhM",
-      "audio_url": "",
-      "duration": "52:36",
-      "description": "Google DeepMind's CEO says Google \"kind of invented about 90% of the technologies that everybody's using today.\" Then he ...",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": "U6PNWT8GHhM",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=U6PNWT8GHhM! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "Daily Dose of Stand-Up",
-      "domain": "ai",
-      "person": "Jensen Huang",
-      "search_query": "Jensen Huang interview",
-      "guid": "yt:qElLHQD-e4Y",
-      "title": "Congress Grills Jensen Huang for 12 HOURS… Josh Johnson Has Questions! | The Daily Show",
-      "pub_date": "",
-      "pub_date_source": "unverified",
-      "publish_date_unverified": true,
-      "first_seen": "2026-12-16T09:43:04.470074+00:00",
-      "link": "https://www.youtube.com/watch?v=qElLHQD-e4Y",
-      "audio_url": "",
-      "duration": "1:01:09",
-      "description": "Josh Johnson takes on NVIDIA CEO Jensen Huang's 12-hour congressional testimony, the controversy surrounding his answers, ...",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": "qElLHQD-e4Y",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=qElLHQD-e4Y! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "The Shifted Archives",
-      "domain": "ai",
-      "person": "Naval Ravikant",
-      "search_query": "Naval Ravikant AI interview",
-      "guid": "yt:FLDzqZ5DNJY",
-      "title": "Why You Need To Let Go Of Your Old Life | Naval Ravikant",
-      "pub_date": "",
-      "pub_date_source": "unverified",
-      "publish_date_unverified": true,
-      "first_seen": "2026-12-16T09:43:04.470074+00:00",
-      "link": "https://www.youtube.com/watch?v=FLDzqZ5DNJY",
-      "audio_url": "",
-      "duration": "29:39",
-      "description": "Why You Need To Let Go Of Your Old Life | Naval Ravikant Who is Naval Ravikant? Naval Ravikant is an entrepreneur, investor, ...",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": "FLDzqZ5DNJY",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=FLDzqZ5DNJY! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
     },
     {
@@ -740,7 +731,6 @@
     }
   ],
   "errors": [
-    "Latent Space: https://api.substack.com/feed/podcast/1084089.rss attempt 1/3: Client error '403 Forbidden' for url 'https://api.substack.com/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 | https://www.latent.space/feed/podcast/1084089.rss attempt 1/3: Client error '404 Not Found' for url 'https://latent.space/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
     "Naval: https://nav.al/feed attempt 1/3: Client error '403 Forbidden' for url 'https://nav.al/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
   "local_import": {
@@ -749,5 +739,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-23T01:58:20.701181+00:00"
+  "generated_at": "2026-12-23T17:09:11.770775+00:00"
 }

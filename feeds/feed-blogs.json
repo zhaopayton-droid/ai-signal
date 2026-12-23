@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "https://openai.com/index/animating-worlds",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
       "id": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "openai",
       "source_name": "OpenAI",
@@ -55,24 +64,6 @@
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
     },
     {
-      "id": "https://openai.com/index/voyager",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "published": "2026-12-21T14:00:00+00:00",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
-    },
-    {
-      "id": "https://openai.com/index/gpt-ada-physics",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published": "2026-12-21T06:00:00+00:00",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
-    },
-    {
       "id": "https://www.anthropic.com/research/ai-changing-ai-research",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -103,5 +94,5 @@
   "errors": [
     "Stratechery (Ben Thompson): Client error '403 Forbidden' for url 'https://stratechery.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
-  "generated_at": "2026-12-23T01:58:20.701181+00:00"
+  "generated_at": "2026-12-23T17:09:11.770775+00:00"
 }
