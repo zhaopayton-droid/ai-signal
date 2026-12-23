@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
       "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "source": "deepmind",
       "source_name": "Google DeepMind",
@@ -10,6 +19,15 @@
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
     },
     {
+      "id": "https://openai.com/index/openai-safety-cases-update",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
       "id": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -17,6 +35,15 @@
       "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
       "published": "2026-12-22T00:00:00+00:00",
       "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment."
+    },
+    {
+      "id": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts."
     },
     {
       "id": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -46,15 +73,6 @@
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
     },
     {
-      "id": "https://openai.com/index/next-generation-game-development",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "published": "2026-12-21T05:44:00+00:00",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
-    },
-    {
       "id": "https://www.anthropic.com/research/ai-changing-ai-research",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -80,28 +98,10 @@
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "published": "2026-12-21T00:00:00+00:00",
       "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
-    },
-    {
-      "id": "https://www.anthropic.com/research/aligning-claude",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "Sharing our current approach to aligning Claude",
-      "url": "https://www.anthropic.com/research/aligning-claude",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations."
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
     }
   ],
   "errors": [
     "Stratechery (Ben Thompson): Client error '403 Forbidden' for url 'https://stratechery.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
-  "generated_at": "2026-12-22T17:28:18.791510+00:00"
+  "generated_at": "2026-12-23T01:58:20.701181+00:00"
 }

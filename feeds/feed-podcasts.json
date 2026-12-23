@@ -231,25 +231,6 @@
       "transcript_chars": 0
     },
     {
-      "channel": "SemiAnalysis",
-      "speaker_type": "channel",
-      "domain": "ai",
-      "guid": "010621e9-2762-43c7-9d64-7d84a9fa6e2f",
-      "title": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators) | Myron Xie, Clara Ee, Jordan Nanos",
-      "pub_date": "2026-12-08T18:35:36+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--046---Amazon-Built-an-SRAM-Chip-to-Sell-Fast-Tokens-AI-Accelerators--Myron-Xie--Clara-Ee--Jordan-Nanos-e3tqvsk",
-      "audio_url": "https://anchor.fm/s/10fbee758/podcast/play/130956628/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438792823-44100-2-2d6a2afd15b638.mp3",
-      "audio_bytes": 42944051,
-      "duration": "00:44:43",
-      "description": "<p>Amazon walked into re:Invent 2026 with Trainium3SR, an SRAM decode chip that packs 4 GB of SRAM into each package, almost an order of magnitude more than the 500 MB on NVIDIA&#39;s Groq LP30. Until now Amazon paired Trainium for prefill with Cerebras for decode. Now it has its own decode part, and it runs air-cooled next to the Trainium racks already in its datacenters.</p><p><br></p><p>Jordan Nanos (@JordanNanos) sits down with Myron Xie and Clara Ee to explain how Trainium3SR stacks up against Groq and Cerebras, why Jordan is rethinking his doubts about fast tokens when SemiAnalysis still won&#39;t let its own analysts use them, what took Trainium4 from 6x to 10x the compute of Trainium3, why its 1,152-chip NeuronLink scale-up runs on near-packaged optics instead of CPO, how Graviton5 holds up against AMD Venice now that Meta is renting its cores, and what changes when Annapurna starts selling chips outside AWS.</p><p><br></p><p>Referenced:</p><p>The Everything Store Now Sells Annapurna Silicon: https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna</p><p><br></p><p>Chapters:</p><p>(00:00) Amazon&#39;s SRAM Chip</p><p>(04:45) NeuronLink Switching</p><p>(06:12) EFA and SRD</p><p>(07:52) How Decode Runs</p><p>(10:51) Trainium3SR vs Groq vs Cerebras</p><p>(15:46) Do Fast Tokens Matter?</p><p>(21:24) Trainium4</p><p>(23:25) Scale-Up to 1,152 Chips</p><p>(27:54) NPO Is Here</p><p>(33:09) Graviton5</p><p>(36:23) Annapurna Sells Chips</p><p>(38:44) Closing Thoughts</p><p><br></p><p>Ship dates, lane counts and cost figures discussed are SemiAnalysis estimates. Opinions are the speakers&#39; own. Not financial advice.</p>\n",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": null,
-      "transcript_error": "episode_page: Spotify/Anchor catalog pages are show notes, not transcripts; youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
       "channel": "DigitalFoundry",
       "domain": "ai",
       "person": "Demis Hassabis",
@@ -734,6 +715,28 @@
       "transcript_video_id": "RW2ExRs1U3o",
       "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=RW2ExRs1U3o! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
+    },
+    {
+      "channel": "Mario Nawfal",
+      "domain": "ai",
+      "person": "Sam Altman",
+      "search_query": "Sam Altman interview",
+      "guid": "yt:t5fNeZR4eGg",
+      "title": "SAM ALTMAN FORTIFIES HIS $30M DOOMSDAY COMPOUND, AI ATTACKS OVER 30 U.S. STATES – w/ Jeremie Harris",
+      "pub_date": "",
+      "pub_date_source": "unverified",
+      "publish_date_unverified": true,
+      "first_seen": "2026-12-23T01:58:24.715913+00:00",
+      "link": "https://www.youtube.com/watch?v=t5fNeZR4eGg",
+      "audio_url": "",
+      "duration": "48:06",
+      "description": "Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_QA/join ...",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": "t5fNeZR4eGg",
+      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=t5fNeZR4eGg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "transcript_chars": 0
     }
   ],
   "errors": [
@@ -746,5 +749,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-22T17:28:18.791510+00:00"
+  "generated_at": "2026-12-23T01:58:20.701181+00:00"
 }
