@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:09:57.096274+00:00",
+  "generated_at": "2026-12-24T02:18:18.798535+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 76089,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T17:29:30.459304+00:00",
-      "last_seen_at": "2026-12-23T17:09:57.096274+00:00",
-      "expires_at": "2027-01-06T17:09:57.096274+00:00"
+      "last_seen_at": "2026-12-24T02:18:18.798535+00:00",
+      "expires_at": "2027-01-07T02:18:18.798535+00:00"
     },
     {
       "guid": "yt:RaxhwmY0wIg",
@@ -25,8 +25,8 @@
       "transcript_chars": 20522,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-22T03:04:29.955137+00:00",
-      "last_seen_at": "2026-12-23T17:09:57.096274+00:00",
-      "expires_at": "2027-01-06T17:09:57.096274+00:00"
+      "last_seen_at": "2026-12-24T02:18:18.798535+00:00",
+      "expires_at": "2027-01-07T02:18:18.798535+00:00"
     },
     {
       "guid": "https://lexfridman.com/?p=7849",
@@ -51,8 +51,8 @@
       "transcript_chars": 13943,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-19T01:08:44.884660+00:00",
-      "last_seen_at": "2026-12-23T17:09:57.096274+00:00",
-      "expires_at": "2027-01-06T17:09:57.096274+00:00"
+      "last_seen_at": "2026-12-24T02:18:18.798535+00:00",
+      "expires_at": "2027-01-07T02:18:18.798535+00:00"
     },
     {
       "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
