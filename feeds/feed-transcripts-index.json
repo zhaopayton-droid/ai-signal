@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:18:18.798535+00:00",
+  "generated_at": "2026-12-24T17:09:36.825608+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 76089,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T17:29:30.459304+00:00",
-      "last_seen_at": "2026-12-24T02:18:18.798535+00:00",
-      "expires_at": "2027-01-07T02:18:18.798535+00:00"
+      "last_seen_at": "2026-12-24T17:09:36.825608+00:00",
+      "expires_at": "2027-01-07T17:09:36.825608+00:00"
     },
     {
       "guid": "yt:RaxhwmY0wIg",
@@ -25,8 +25,8 @@
       "transcript_chars": 20522,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-22T03:04:29.955137+00:00",
-      "last_seen_at": "2026-12-24T02:18:18.798535+00:00",
-      "expires_at": "2027-01-07T02:18:18.798535+00:00"
+      "last_seen_at": "2026-12-24T17:09:36.825608+00:00",
+      "expires_at": "2027-01-07T17:09:36.825608+00:00"
     },
     {
       "guid": "https://lexfridman.com/?p=7849",
@@ -51,8 +51,8 @@
       "transcript_chars": 13943,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-19T01:08:44.884660+00:00",
-      "last_seen_at": "2026-12-24T02:18:18.798535+00:00",
-      "expires_at": "2027-01-07T02:18:18.798535+00:00"
+      "last_seen_at": "2026-12-24T17:09:36.825608+00:00",
+      "expires_at": "2027-01-07T17:09:36.825608+00:00"
     },
     {
       "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
@@ -105,19 +105,6 @@
       "cached_at": "2026-12-17T16:24:56.638641+00:00",
       "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
       "expires_at": "2027-01-01T16:09:28.258743+00:00"
-    },
-    {
-      "guid": "yt:R_PYLVrZnnw",
-      "link": "https://www.youtube.com/watch?v=R_PYLVrZnnw",
-      "channel": "TIME",
-      "title": "Jensen Huang Testimony LIVE: Senate Grills Nvidia CEO",
-      "pub_date": "2026-12-03T18:27:53+00:00",
-      "transcript_path": "feeds/transcripts/2374c46f1ff0013cfba86d4f.txt",
-      "transcript_chars": 165008,
-      "transcript_source": "youtube_transcript_api",
-      "cached_at": "2026-12-06T03:00:34.470419+00:00",
-      "last_seen_at": "2026-12-10T10:12:53.848881+00:00",
-      "expires_at": "2026-12-24T10:12:53.848881+00:00"
     }
   ]
 }

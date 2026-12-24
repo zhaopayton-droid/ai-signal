@@ -37,24 +37,6 @@
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
     },
     {
-      "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "published": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
-    },
-    {
-      "id": "https://openai.com/index/openai-safety-cases-update",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-    },
-    {
       "id": "https://www.anthropic.com/research/oss-scanner-dec-2026",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -76,5 +58,5 @@
   "errors": [
     "Stratechery (Ben Thompson): Client error '403 Forbidden' for url 'https://stratechery.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
-  "generated_at": "2026-12-24T02:17:16.258181+00:00"
+  "generated_at": "2026-12-24T17:08:30.171755+00:00"
 }
