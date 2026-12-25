@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-25T02:13:05.323794+00:00",
+  "generated_at": "2026-12-25T17:11:01.976326+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "yt:uCV9DYOT3hQ",
+      "link": "https://www.youtube.com/watch?v=uCV9DYOT3hQ",
+      "channel": "Times Now World",
+      "title": "JENSEN HUANG LIVE GRILLING | Nvidia CEO Testifies Before Senate Banking Committee; Lawmakers Erupt",
+      "pub_date": "",
+      "transcript_path": "feeds/transcripts/533cb7a696c6544f94ab5bbf.txt",
+      "transcript_chars": 220830,
+      "transcript_source": "youtube_transcript_api",
+      "cached_at": "2026-12-25T17:11:01.976326+00:00",
+      "last_seen_at": "2026-12-25T17:11:01.976326+00:00",
+      "expires_at": "2027-01-08T17:11:01.976326+00:00"
+    },
     {
       "guid": "https://www.dwarkesh.com/p/sergey-levine-2",
       "link": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -12,8 +25,8 @@
       "transcript_chars": 76089,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T17:29:30.459304+00:00",
-      "last_seen_at": "2026-12-25T02:13:05.323794+00:00",
-      "expires_at": "2027-01-08T02:13:05.323794+00:00"
+      "last_seen_at": "2026-12-25T17:11:01.976326+00:00",
+      "expires_at": "2027-01-08T17:11:01.976326+00:00"
     },
     {
       "guid": "yt:RaxhwmY0wIg",
@@ -25,8 +38,8 @@
       "transcript_chars": 20522,
       "transcript_source": "youtube_transcript_api",
       "cached_at": "2026-12-22T03:04:29.955137+00:00",
-      "last_seen_at": "2026-12-25T02:13:05.323794+00:00",
-      "expires_at": "2027-01-08T02:13:05.323794+00:00"
+      "last_seen_at": "2026-12-25T17:11:01.976326+00:00",
+      "expires_at": "2027-01-08T17:11:01.976326+00:00"
     },
     {
       "guid": "https://lexfridman.com/?p=7849",
