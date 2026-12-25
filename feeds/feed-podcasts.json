@@ -1,6 +1,25 @@
 {
   "podcasts": [
     {
+      "channel": "SemiAnalysis",
+      "speaker_type": "channel",
+      "domain": "ai",
+      "guid": "e826db44-a11e-4806-b914-9650df7fcbd5",
+      "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout) | Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Jordan Nanos",
+      "pub_date": "2026-12-24T20:31:28+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/2027-Outlook---50-Gigawatts-Is-Now-Consensus--What-Happens-Next--Year-End-Special-The-Buildout--Jeremie-Eliahou-Ontiveros--Reyk-Knuhtsen--Jordan-Nanos-e3uvgmv",
+      "audio_url": "https://anchor.fm/s/10fbee758/podcast/play/132153503/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440445562-44100-2-a47c5930cecb4.mp3",
+      "audio_bytes": 26300498,
+      "duration": "00:27:23",
+      "description": "<p>SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is &quot;yeah, that&#39;s a given.&quot;</p><p><br></p><p>Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to build more than Amazon next year, why Reyk thinks CoreWeave gets vindicated, what kind of neocloud struggles, and how 20 agents turned a week of research into an afternoon. Then come the bets, and the losers owe a public apology.</p><p><br></p><p>Referenced:</p><p>Datacenters 2027: The Year of Acceleration: https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration</p><p>SpaceX 10GW in 2027: https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real</p><p>The Chinese AI Infrastructure Boom: https://newsletter.semianalysis.com/p/the-chinese-ai-infrastructure-boom</p><p>Claude Code is the Inflection Point: https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point</p><p><br></p><p>Chapters:</p><p>(00:00) Opening</p><p>(00:53) The 50 Gigawatt Consensus</p><p>(02:28) Demand Dips, SpaceX Builds</p><p>(03:37) A Year Ago</p><p>(05:00) Neoclouds in 2026</p><p>(06:53) The Leasing Signal</p><p>(08:50) How the Work Changed</p><p>(10:18) Working From Slack</p><p>(12:45) What Shipped</p><p>(15:51) One Database</p><p>(16:17) 2027 Hot Takes</p><p>(18:24) The $46B Request</p><p>(19:06) The Cyber Bet</p><p>(20:43) Neoclouds Struggle</p><p>(23:15) GPU Rental Prices</p><p>(25:21) The H100 Bet</p><p><br></p><p>Predictions and opinions are the speakers&#39; own. Not financial advice.</p>\n",
+      "transcript_available": false,
+      "transcript_source": null,
+      "transcript_url": null,
+      "transcript_video_id": null,
+      "transcript_error": "episode_page: Spotify/Anchor catalog pages are show notes, not transcripts; youtube: No YouTube video id in link",
+      "transcript_chars": 0
+    },
+    {
       "channel": "It's 秀 TIME",
       "speaker_type": "channel",
       "domain": "ai",
@@ -208,50 +227,6 @@
       "transcript_url": null,
       "transcript_video_id": null,
       "transcript_error": "episode_page: No transcript link or transcript-like page text found; youtube: No YouTube video id in link",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "Cleo Abram",
-      "domain": "ai",
-      "person": "Dario Amodei",
-      "search_query": "Dario Amodei interview",
-      "guid": "yt:GZ5yON9Bhpk",
-      "title": "Big New Announcement with Anthropic's Dario Amodei (EXCLUSIVE)",
-      "pub_date": "",
-      "pub_date_source": "unverified",
-      "publish_date_unverified": true,
-      "first_seen": "2026-12-18T01:15:10.991457+00:00",
-      "link": "https://www.youtube.com/watch?v=GZ5yON9Bhpk",
-      "audio_url": "",
-      "duration": "59:57",
-      "description": "The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conversations with the biggest leaders in science ...",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": "GZ5yON9Bhpk",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GZ5yON9Bhpk! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "transcript_chars": 0
-    },
-    {
-      "channel": "Deirdre Bosa",
-      "domain": "ai",
-      "person": "Alex Karp",
-      "search_query": "Alex Karp Palantir AI interview",
-      "guid": "yt:NJuVfCYdADc",
-      "title": "Palantir's Alex Karp on Anthropic’s \"One Model to Rule Everything\" & Why He's Backing Open Source",
-      "pub_date": "",
-      "pub_date_source": "unverified",
-      "publish_date_unverified": true,
-      "first_seen": "2026-12-18T01:15:10.991457+00:00",
-      "link": "https://www.youtube.com/watch?v=NJuVfCYdADc",
-      "audio_url": "",
-      "duration": "20:50",
-      "description": "Live from Palantir's AIPCon on a brutal day for tech stocks, Palantir CEO Alex Karp joins for an unfiltered 20-minute conversation ...",
-      "transcript_available": false,
-      "transcript_source": null,
-      "transcript_url": null,
-      "transcript_video_id": "NJuVfCYdADc",
-      "transcript_error": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=NJuVfCYdADc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nThere are two things you can do to work around this:\n1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
       "transcript_chars": 0
     },
     {
@@ -677,8 +652,8 @@
     }
   ],
   "errors": [
-    "Naval: https://nav.al/feed attempt 1/3: Client error '403 Forbidden' for url 'https://nav.al/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-    "Latent Space: https://api.substack.com/feed/podcast/1084089.rss attempt 1/3: Client error '403 Forbidden' for url 'https://api.substack.com/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 | https://www.latent.space/feed/podcast/1084089.rss attempt 1/3: Client error '404 Not Found' for url 'https://latent.space/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    "Latent Space: https://api.substack.com/feed/podcast/1084089.rss attempt 1/3: Client error '403 Forbidden' for url 'https://api.substack.com/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 | https://www.latent.space/feed/podcast/1084089.rss attempt 1/3: Client error '404 Not Found' for url 'https://latent.space/feed/podcast/1084089.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+    "Naval: https://nav.al/feed attempt 1/3: Client error '403 Forbidden' for url 'https://nav.al/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
   "local_import": {
     "candidates": 0,
@@ -686,5 +661,5 @@
     "filled": 0,
     "reused": 0
   },
-  "generated_at": "2026-12-24T17:08:30.171755+00:00"
+  "generated_at": "2026-12-25T02:12:01.126029+00:00"
 }
