@@ -1,17 +1,17 @@
 {
   "articles": [
     {
-      "id": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "Tools for building a golden library for all of mathematics",
-      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians."
+      "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published": "2026-12-27T14:50:31+00:00",
+      "summary": ""
     }
   ],
   "errors": [
     "Stratechery (Ben Thompson): Client error '403 Forbidden' for url 'https://stratechery.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
-  "generated_at": "2026-12-25T17:10:03.285880+00:00"
+  "generated_at": "2026-12-27T16:52:45.692232+00:00"
 }
