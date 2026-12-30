@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-30T02:29:30.975449+00:00",
+  "generated_at": "2026-12-30T17:34:45.465351+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
+      "link": "https://latent.space/p/dailygram",
+      "channel": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "pub_date": "2026-12-29T21:57:06+00:00",
+      "transcript_path": "feeds/transcripts/c5487900fe9c42bab9868784.txt",
+      "transcript_chars": 87846,
+      "transcript_source": "rss_transcript",
+      "cached_at": "2026-12-30T17:34:45.465351+00:00",
+      "last_seen_at": "2026-12-30T17:34:45.465351+00:00",
+      "expires_at": "2027-01-13T17:34:45.465351+00:00"
+    },
     {
       "guid": "yt:uCV9DYOT3hQ",
       "link": "https://www.youtube.com/watch?v=uCV9DYOT3hQ",
