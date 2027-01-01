@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T02:30:40.805484+00:00",
+  "generated_at": "2027-01-01T18:03:35.712075+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "01a2ce05-ad66-7654-ad6a-6dc07f7b4612",
+      "link": "https://latent.space/p/2026-recap",
+      "channel": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "pub_date": "2026-12-31T21:37:40+00:00",
+      "transcript_path": "feeds/transcripts/4a4a2d3158a70e0a63436a50.txt",
+      "transcript_chars": 15022,
+      "transcript_source": "episode_page",
+      "cached_at": "2027-01-01T18:03:35.712075+00:00",
+      "last_seen_at": "2027-01-01T18:03:35.712075+00:00",
+      "expires_at": "2027-01-15T18:03:35.712075+00:00"
+    },
+    {
+      "guid": "01a2c8ba-140d-756e-863e-f0afc52d3bed",
+      "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+      "channel": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "pub_date": "2026-12-30T22:38:12+00:00",
+      "transcript_path": "feeds/transcripts/782634084dc573ea5072dcbd.txt",
+      "transcript_chars": 105557,
+      "transcript_source": "rss_transcript",
+      "cached_at": "2027-01-01T18:03:35.712075+00:00",
+      "last_seen_at": "2027-01-01T18:03:35.712075+00:00",
+      "expires_at": "2027-01-15T18:03:35.712075+00:00"
+    },
     {
       "guid": "https://lexfridman.com/?p=7858",
       "link": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
@@ -12,8 +38,8 @@
       "transcript_chars": 150542,
       "transcript_source": "description_transcript_link",
       "cached_at": "2027-01-01T02:30:40.805484+00:00",
-      "last_seen_at": "2027-01-01T02:30:40.805484+00:00",
-      "expires_at": "2027-01-15T02:30:40.805484+00:00"
+      "last_seen_at": "2027-01-01T18:03:35.712075+00:00",
+      "expires_at": "2027-01-15T18:03:35.712075+00:00"
     },
     {
       "guid": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
@@ -25,8 +51,8 @@
       "transcript_chars": 87846,
       "transcript_source": "rss_transcript",
       "cached_at": "2026-12-30T17:34:45.465351+00:00",
-      "last_seen_at": "2026-12-30T17:34:45.465351+00:00",
-      "expires_at": "2027-01-13T17:34:45.465351+00:00"
+      "last_seen_at": "2027-01-01T18:03:35.712075+00:00",
+      "expires_at": "2027-01-15T18:03:35.712075+00:00"
     },
     {
       "guid": "yt:uCV9DYOT3hQ",
@@ -92,58 +118,6 @@
       "cached_at": "2026-12-19T01:08:44.884660+00:00",
       "last_seen_at": "2026-12-25T02:13:05.323794+00:00",
       "expires_at": "2027-01-08T02:13:05.323794+00:00"
-    },
-    {
-      "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
-      "link": "https://latent.space/p/atlassian",
-      "channel": "Latent Space",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "pub_date": "2026-12-18T15:00:00+00:00",
-      "transcript_path": "feeds/transcripts/6595d586253e56932056894f.txt",
-      "transcript_chars": 10615,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-18T16:09:28.258743+00:00",
-      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
-      "expires_at": "2027-01-01T16:09:28.258743+00:00"
-    },
-    {
-      "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
-      "link": "https://latent.space/p/langchain-agents",
-      "channel": "Latent Space",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "pub_date": "2026-12-17T14:07:52+00:00",
-      "transcript_path": "feeds/transcripts/4d90f5c107edf8fac11f744b.txt",
-      "transcript_chars": 101383,
-      "transcript_source": "rss_transcript",
-      "cached_at": "2026-12-17T16:24:56.638641+00:00",
-      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
-      "expires_at": "2027-01-01T16:09:28.258743+00:00"
-    },
-    {
-      "guid": "01a281bc-e138-7f24-b085-d6ef0c4963a5",
-      "link": "https://latent.space/p/dyno",
-      "channel": "Latent Space",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "pub_date": "2026-12-17T02:22:56+00:00",
-      "transcript_path": "feeds/transcripts/d460320d38050d1ebe595fbe.txt",
-      "transcript_chars": 122025,
-      "transcript_source": "rss_transcript",
-      "cached_at": "2026-12-17T16:24:56.638641+00:00",
-      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
-      "expires_at": "2027-01-01T16:09:28.258743+00:00"
-    },
-    {
-      "guid": "01a27bac-5d03-711c-b979-513824f283c2",
-      "link": "https://latent.space/p/harbor",
-      "channel": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "pub_date": "2026-12-15T21:51:03+00:00",
-      "transcript_path": "feeds/transcripts/b5697e5b103816e343d81c6f.txt",
-      "transcript_chars": 11001,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-17T16:24:56.638641+00:00",
-      "last_seen_at": "2026-12-18T16:09:28.258743+00:00",
-      "expires_at": "2027-01-01T16:09:28.258743+00:00"
     }
   ]
 }

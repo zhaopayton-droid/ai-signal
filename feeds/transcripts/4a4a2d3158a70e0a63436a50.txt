@@ -1,65 +1,81 @@
-Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes — Latent Space Skip to content
+Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review) — Latent Space Skip to content
 The AI Engineer publication
 Search ⌘ K
 Appearance Light Dark System
 Welcome back ⌄
 Signed in with Google Email & account My shortlist Membership & billing View paid plans Sign out
 ← Podcasts
-Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes
+Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)
 Latent.Space
-Dec 18 · 56 min
+Dec 31, 2026 · 56 min
 Read transcript Captions (VTT)
 Play video
-Watch the annotated episode on YouTube :
-📺 https://youtu.be/5AC_gIAjrtg
-When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!)
-In this episode
-Inside Eduardo Sonnino and David Hoang’s Story Factory and the pixel-perfect Loom replica (16:05)
-Bringing an agent to a meeting vs. sending it in your place
-How Jira connects specs and team decisions to Claude Code, Codex and Cursor
-How Teamwork Graph picks the context for one Jira issue and Rovo makes it searchable across apps
-What DX learned from 340,000+ engineers across 500+ organizations
-AI’s
-of merged code hit 70% in October. How much of it stuck around?
-How to get your best AI engineers out of the “wizard tower” and into the town square
-Dex Horthy’s No AI Slop Manifesto and which changes can safely skip human review
-If you pay by the story point, who gets to estimate the work?
-How Atlassian uses Dia internally and why a browser needs a Linux VM to play tic-tac-toe
-Check out Atlassian's AI SDLC Index for the latest DX data on how the software development lifecycle is evolving.
-For the latest in developer tooling and Atlassian's innovation, head over to jira.dev .
-Chapters
-00:00 Cold open
-00:57 Covering Atlassian’s IPO
-03:31 Why the ticker is TEAM
-07:37 Pairing, delegation and autonomy
-09:30 From AI novice to AI native
-11:00 From prompts to software factories
-13:03 Building Story Factory
-15:12 From PRs to programmable assets
-16:05 The Loom demo and the Swift replica
-19:31 Why Atlassian started building Teamwork Graph
-23:12 How much context does a task need?
-25:26 Turning sessions into memories
-27:29 Beyond token leaderboards
-30:30 Comparing teams and companies
-32:52 How much AI code survives?
-37:01 Code review and the cost of output
-38:19 Paying by the story point
-40:52 The wizard tower
-42:19 The No AI Slop Manifesto
-45:18 A living software factory
-49:37 A costly overnight run
-51:20 The Browser Company, Arc and Dia
-54:29 Closing thoughts
-Further reading
-Teamwork Graph CLI
-Atlassian AI SDLC Index
-DX’s April–October 2026 analysis
-No AI Slop Manifesto
-Agile Manifesto
-The Browser Company joins Atlassian
-Dia
-Thanks to Atlassian for sponsoring Latent Space and arranging this interview!
+I spent a year tweeting about JavaScript, TypeScript and React. Crickets.
+Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan
+d it. Was that luck?
+Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain?
+Watch the full episode or jump to the 2026 recap .
+Show notes · Creating luck
+00:00 Our 2026 finale
+01:47 Thanks to our sponsor GiveDirectly . Juliano and the $116 he set aside for his father’s tombstone
+02:51 The full Pragmatic Engineer interview
+03:05 The Coding Career Handbook , The Tech Resume Inside Out and a rubber duck
+03:33 Learn in Public and the React TypeScript Cheatsheets
+04:15 How to Create Luck
+05:03 Four kinds of luck, from blind to magnetic
+06:44 My React Suspense write-up and Pick Up What They Put Down
+How a job gets a name
+We planned a demo night for 15–20 people. Two hundred signed up. What would they put on their résumés?
+07:54 Betting $40K on ai.engineer
+09:27 The hackathon and our call for demos
+10:45 The Rise of the AI Engineer with input from Sarah Guo and Alessio
+13:24 I borrowed the title from Maxime Beauchemin’s The Rise of the Data Engineer
+15:11 Can you make a field happen? Our first Summit
+16:06 What we stole from game developers at GDC
+17:31 Looking outside tech
+2026 in Latent Space
+50 episodes in 2023, 57 in 2024, 82 in 2025 and 134 in 2026 . If you listened to all 153 hours, you spent over six days with us. I’m sorry and you’re welcome.
+18:53 Back in the studio
+19:22 One of you watched 168 videos !
+20:50 YouTube, audio and 251 editions of AINews
+21:38 How many brain cells does this podcast take?
+What you watched
+22:23 Sean Lie on Cerebras and Diogo Almeida on Jev’s System One models
+23:47 Richard Socher , Periodic Labs , OpenRouter with Anjney Midha and Mark Chen flambéing shrimp . Plus Claude Code and Grok Bot in a meeting .
+24:19 From Smallville to Simile with Joon Sung Park
+25:25 How we pick guests and disclose investments
+26:31 The YouTube advice we ignored. Veritasium on clickbait
+What you listened to
+28:16 Your top
+s included Marc Andreessen on browsers , drones with Noah Smith , harness engineering at OpenAI , Claude Cowork , Shopify , Jeff Dean , Notion and vibe physics .
+What you read
+30:02 Our most-read essay was How to Kill the Code Review . By December we were asking Atlassian and Greptile what humans still review.
+The rest of the top five
+• Why OpenAI Should Build Slack
+• Experts Have World Models. LLMs Have Word Models.
+• The Claude Code Source Leak
+• Anthropic’s Agent Autonomy study
+The people behind the mic
+32:23 Thank you, Alessio. Our launch tweet and our first studio
+33:56 Thank you, Allen. In-Context Cooking with Dylan Patel
+35:40 Vibhu, Brandon, RJ and Paper Club
+36:08 Three of Jeff Huber’s top ten were ours! What AlphaFold missed , Periodic Labs on discovery and a GPU for biology .
+37:48 From Heather Kulik and Max Welling outdoors at NeurIPS to Priscilla Chan and Mark Zuckerberg at Biohub
+40:26 Forward Deployed with Basil Chatha. Inside Ode
+41:23 Why we still build things
+43:17 Alejandro, Adlin’s story and how we pay for the studio
+44:38 Why I’ll never sell Latent Space
+Making the show and looking ahead
+45:11 What a finger snap tells our AI video editor to cut
+46:38 Teaching Smol to find footage. Did we pull off Scaling without Slop ?
+48:23 Learning just in time in 2027
+50:29 Your reviews. Do we talk like insiders?
+52:10 Ivan Leo at 4am on Discord and Joe Choi-Greene’s LlamaIndex search
+53:35 Andrej Karpathy’s post and my wish for 2027 , somewhere between Twitter and Anthropic Slack
+Which episode changed something you built this year? Comment on YouTube ,
+the video and review us on Apple Podcasts .
+Happy New Year!
+swyx
 Thanks for reading
 Stay a little ahead of the curve.
 Fresh ideas, original reporting, and deep conversations in your inbox.
@@ -70,22 +86,79 @@ Get tickets
 Most popular
 Past 30 days All time
 1 The Case for AI Systems Engineering
-2 The War Against Slop and an Emerging Weapon to Fight it: Formal Verification
-3 Scaling without Slop
-4 Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double
-5 Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
+2 The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology
+3 Top 5 AI Software Development Trends of 2026
+4 Scaling without Slop
+5 OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use
 1 The 2025 AI Engineer Reading List
 2 Taste is your moat — with Dylan Field, Figma
 3 The Rise of the AI Engineer
 4 o1 isn’t a chat model (and that’s the point)
 5 GPT-5 Hands-On: Welcome to the Stone Age
 Best of AI
-DH
 Person · Wiki
-Dex Horthy
-HumanLayer founder and author of 12-Factor Agents, focused on context management, human oversight, and reliable AI-assisted software development.
+Sarah Guo
+Sarah Guo backed companies building tools for artificial intelligence at Greylock Partners before starting her own investment firm in 2022.
 AI-generated. Awaiting human review.
-As of 2026-09-20 Open profile Back to article Full wiki entry
+As of 2026-12-29 Open profile Back to article Full wiki entry
+Person · Wiki
+Sean Lie
+Sean Lie co-founded Cerebras Systems and helped develop processors that use an entire silicon wafer to run neural networks.
+AI-generated. Awaiting human review.
+As of 2026-12-29 Open profile Back to article Full wiki entry
+Organization · Wiki
+Cerebras
+Cerebras builds wafer-scale AI processors and complete computers around them, supplying training systems and low-latency inference through on-premises hardware and cloud services.
+AI-generated. Awaiting human review.
+As of 2026-09-17 Open profile Back to article Full wiki entry
+Organization · Wiki
+OpenRouter
+OpenRouter combines a common API for AI models with routing, failover, billing and enterprise controls. Its platform separates choosing a model from choosing the provider that serves it.
+AI-generated. Awaiting human review.
+As of 2026-10-18 Open profile Back to article Full wiki entry
+Person · Wiki
+Anjney Midha
+Anjney Midha co-founded the augmented reality company Ubiquity6 and later helped organize
+d access to computing power for AI research.
+AI-generated. Awaiting human review.
+As of 2026-12-29 Open profile Back to article Full wiki entry
+MC
+Person · Wiki
+Mark Chen
+Mark Chen led the development of Codex, the OpenAI model that powered the first version of GitHub Copilot.
+AI-generated. Awaiting human review.
+As of 2026-12-29 Open profile Back to article Full wiki entry
+Person · Wiki
+Joon Sung Park
+Joon Sung Park studies how artificial intelligence can simulate social interactions and predict individual responses to surveys and experiments.
+AI-generated. Awaiting human review.
+As of 2026-12-29 Open profile Back to article Full wiki entry
+Person · Wiki
+Marc Andreessen
+Marc Andreessen helped popularize the World Wide Web with Mosaic and later became a venture capitalist investing in software and artificial intelligence companies.
+AI-generated. Awaiting human review.
+As of 2026-12-29 Open profile Back to article Full wiki entry
+NS
+Person · Wiki
+Noah Smith
+Noah Smith writes about economic policy, technological change and Japan’s economy in his newsletter, Noahpinion.
+AI-generated. Awaiting human review.
+As of 2026-12-29 Open profile Back to article Full wiki entry
+Organization · Wiki
+OpenAI
+The organization behind ChatGPT, the OpenAI API, and Codex has evolved from nonprofit research into large-scale model development, commercial deployment, and agent platforms.
+AI-generated. Awaiting human review.
+As of 2026-10-18 Open profile Back to article Full wiki entry
+Person · Wiki
+Jeff Dean
+Jeff Dean co-founded Google Brain and later became chief executive of Discovery Loop, a company developing software to automate machine learning research.
+AI-generated. Awaiting human review.
+As of 2026-12-29 Open profile Back to article Full wiki entry
+Organization · Wiki
+Anthropic
+The company behind Claude combines model development with alignment and interpretability research, coding tools, agent infrastructure, and evolving safeguards.
+AI-generated. Awaiting human review.
+As of 2026-10-18 Open profile Back to article Full wiki entry
 Keep exploring
 The archive
 Find more essays and conversations in the archive →
@@ -94,10 +167,10 @@ Explore
 Articles AI News Podcasts YouTube The archive The wiki Best of AI
 Community
 Community AI news The Latent Space community AI Engineer conferences
-to the newsletter Become a paid member About us Sponsorship inquiries
+to the newsletter Become a paid member About us Send us a tip Sponsorship inquiries
 Listen & follow
 Apple Podcasts Spotify YouTube X / Twitter RSS feeds Podcast RSS
-© 2026 Latent Space Meet us at
+© 2027 Latent Space Meet us at
 Status Privacy Terms
 ×
 Join Latent Space.
