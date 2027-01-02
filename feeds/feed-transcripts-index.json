@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:03:35.712075+00:00",
+  "generated_at": "2027-01-02T02:28:12.974036+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -38,8 +38,8 @@
       "transcript_chars": 150542,
       "transcript_source": "description_transcript_link",
       "cached_at": "2027-01-01T02:30:40.805484+00:00",
-      "last_seen_at": "2027-01-01T18:03:35.712075+00:00",
-      "expires_at": "2027-01-15T18:03:35.712075+00:00"
+      "last_seen_at": "2027-01-02T02:28:12.974036+00:00",
+      "expires_at": "2027-01-16T02:28:12.974036+00:00"
     },
     {
       "guid": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
